@@ -4,13 +4,48 @@
     "description": "Claude·Codex·Gemini·Antigravity IDE 구독 사용량을 트레이 아이콘·데스크톱 위젯·통계 창으로 보여 주는 Windows 데스크톱 앱. 5시간·주간 한도와 초기화까지 남은 시간, 소진 예측, 임계치 알림을 제공합니다. (Tauri v2 + Svelte)",
     "createdAt": "2026-07-18T13:18:06Z",
     "updatedAt": "2026-11-13T03:57:28Z",
-    "pushedAt": "2026-11-26T12:09:11Z",
+    "pushedAt": "2026-12-06T12:37:43Z",
     "url": "https://github.com/soma0sd/Session-Meter",
     "homepageUrl": null,
     "isArchived": false,
     "isPrivate": false,
-    "commits": 42,
+    "commits": 49,
     "commit": [
+      {
+        "message": "feat: release SessionMeter v2.1.0 with icon-based compact widgets and session persistence fixes (#33)",
+        "url": "https://github.com/soma0sd/Session-Meter/commit/48cbf0702c181a35de1835311b073090c1bc2a99",
+        "date": "2026-12-06T12:37:23Z"
+      },
+      {
+        "message": "feat: release SessionMeter v2.0.0 with placement layouts and per-window reset clocks (#32)\n\nDocked placement layouts (cards, bars, rings), headerless dock with right-click menu, per-window reset clocks, battery line, tick row and spark line styles. Updates changelogs, manual, README and Store notes.\n\nCo-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>",
+        "url": "https://github.com/soma0sd/Session-Meter/commit/996e33fc4fadce9eaad48f9dd067e49185f717e9",
+        "date": "2026-12-05T07:57:39Z"
+      },
+      {
+        "message": "chore(deps): bump cookie from 0.18.1 to 0.18.3 in /src-tauri (#29)\n\nBumps [cookie](https://github.com/rwf2/cookie-rs) from 0.18.1 to 0.18.3.\n- [Changelog](https://github.com/rwf2/cookie-rs/blob/master/CHANGELOG.md)\n- [Commits](https://github.com/rwf2/cookie-rs/compare/0.18.1...0.18.3)\n\n---\nupdated-dependencies:\n- dependency-name: cookie\n  dependency-version: 0.18.3\n  dependency-type: indirect\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+        "url": "https://github.com/soma0sd/Session-Meter/commit/4c62018c5abe7ea066534ace6835b7fcca9e3f50",
+        "date": "2026-12-04T09:33:39Z"
+      },
+      {
+        "message": "feat: release SessionMeter v1.10.0 with an icons-only one-line widget style (#31)\n\n- Add the \"Icons Only, One Line\" compact style: icon plus segmented gauge per\n  service, no header row, columns fit their content, duplicate secondary\n  values omitted\n- Open the kebab menu of that layout in the menu window beside the widget\n  (no window resize, so no flicker at the bottom of the screen); the menu\n  toggles always-on-top and move lock, and a second kebab press closes it\n- Bump version to 1.10.0, update changelogs and Store listing notes\n\nCo-authored-by: soma0sd <soma0sd@users.noreply.github.com>\nCo-authored-by: Claude Sonnet 5.5 <noreply@anthropic.com>",
+        "url": "https://github.com/soma0sd/Session-Meter/commit/5c9e754c0385d185eb9186f58c2985b1bc70ce54",
+        "date": "2026-12-04T06:37:38Z"
+      },
+      {
+        "message": "feat: release SessionMeter v1.9.0 with five compact widget styles (#30)\n\n- add inline-chip, twin-bars, ring-dot, segment-battery, number-only styles\n- show both Antigravity model groups at once and drop the group switch\n- remove concentric-rings and vertical-pillars-detailed with automatic\n  replacement of saved styles (Rust migration plus frontend mapping)\n- label the secondary window in compact Focus & Slim, show the percentage\n  in the centre of compact hex rings and semi-arcs, enlarge small text\n- update docs gallery, README and Store listing release notes\n\nCo-authored-by: soma0sd <soma0sd@users.noreply.github.com>\nCo-authored-by: Claude Sonnet 5.5 <noreply@anthropic.com>",
+        "url": "https://github.com/soma0sd/Session-Meter/commit/4259e4ba1cf5e67e04384454385ee8b63a349750",
+        "date": "2026-12-04T03:22:01Z"
+      },
+      {
+        "message": "docs: update Store listing release notes for 1.8.1 (#28)\n\nCo-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>",
+        "url": "https://github.com/soma0sd/Session-Meter/commit/bbca774a6106bd4acdbae5612b1d74120a5b0b5a",
+        "date": "2026-11-30T01:41:58Z"
+      },
+      {
+        "message": "fix: release SessionMeter v1.8.1 to keep Settings closed at startup (#27)\n\nIgnore a second launch within 120 seconds of the first so duplicate startup launches no longer open Settings.\n\nCo-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>",
+        "url": "https://github.com/soma0sd/Session-Meter/commit/a4a3d18e59686c559b8f1e39ad9c59e2f8480941",
+        "date": "2026-11-30T01:15:50Z"
+      },
       {
         "message": "feat: release SessionMeter v1.8.0 with six interface languages (#26)\n\nCo-authored-by: soma0sd <soma0sd@users.noreply.github.com>",
         "url": "https://github.com/soma0sd/Session-Meter/commit/7a2899dc42340415229a2c569e34940ce1eb6abe",
@@ -224,17 +259,17 @@
     ],
     "languages": [
       {
-        "size": 291945,
+        "size": 316516,
         "name": "Rust",
         "color": "#dea584"
       },
       {
-        "size": 139067,
+        "size": 162674,
         "name": "Svelte",
         "color": "#ff3e00"
       },
       {
-        "size": 36793,
+        "size": 41392,
         "name": "TypeScript",
         "color": "#3178c6"
       },
@@ -270,13 +305,18 @@
     "description": null,
     "createdAt": "2021-12-14T10:15:29Z",
     "updatedAt": "2026-10-26T05:28:15Z",
-    "pushedAt": "2026-11-24T12:04:59Z",
+    "pushedAt": "2026-12-04T06:59:18Z",
     "url": "https://github.com/soma0sd/Tistory-Simple-Skin",
     "homepageUrl": null,
     "isArchived": false,
     "isPrivate": false,
-    "commits": 24,
+    "commits": 25,
     "commit": [
+      {
+        "message": "chore(deps): bump http-proxy-middleware from 2.0.10 to 2.0.12 (#34)\n\nBumps [http-proxy-middleware](https://github.com/chimurai/http-proxy-middleware) from 2.0.10 to 2.0.12.\n- [Release notes](https://github.com/chimurai/http-proxy-middleware/releases)\n- [Changelog](https://github.com/chimurai/http-proxy-middleware/blob/v2.0.12/CHANGELOG.md)\n- [Commits](https://github.com/chimurai/http-proxy-middleware/compare/v2.0.10...v2.0.12)\n\n---\nupdated-dependencies:\n- dependency-name: http-proxy-middleware\n  dependency-version: 2.0.12\n  dependency-type: indirect\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+        "url": "https://github.com/soma0sd/Tistory-Simple-Skin/commit/0418df28c53a5b079a6172ae48f272abfc1f024f",
+        "date": "2026-12-04T06:58:00Z"
+      },
       {
         "message": "fix(deps): resolve remaining medium security alerts",
         "url": "https://github.com/soma0sd/Tistory-Simple-Skin/commit/c410a4bd0c70bcf89d29c5639aa9e45812e6dc9a",
@@ -422,268 +462,22 @@
     ]
   },
   {
-    "nameWithOwner": "soma0sd/Jekyll.Webtextbook-note",
-    "description": "GitHub Pages를 위한 Jekyll용 테마를 제작하는 동안 배우고 느낀 것들을 정리한 문서입니다.",
-    "createdAt": "2018-06-19T18:35:43Z",
-    "updatedAt": "2026-09-04T13:53:50Z",
-    "pushedAt": "2026-11-24T05:16:36Z",
-    "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note",
-    "homepageUrl": null,
-    "isArchived": false,
-    "isPrivate": false,
-    "commits": 43,
-    "commit": [
-      {
-        "message": "Lock Jekyll build to patched Ruby dependencies",
-        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/893a114a356f99887d3b0495de029db08c8f71a1",
-        "date": "2026-11-24T02:16:12Z"
-      },
-      {
-        "message": "fix(security): upgrade bundled jQuery 3.3.1 -> 3.7.1 (#2)\n\njs/jquery-3.3.1.min.js is served directly by the site and is affected by\nthe jQuery XSS advisory fixed in 3.4.0 (GHSA-6c3j-c64m-qhgq): passing\nHTML from an untrusted source to DOM manipulation methods could execute\nuntrusted code even after sanitisation.\n\nReplaced the vendored copy with 3.7.1 from code.jquery.com and updated\nthe single reference in _layouts/default.html. 3.7.x is API-compatible\nwith 3.3 for the usage here (document.js, jQuery.S0.scrollbar.js,\nlayout-control.js, layout-topbar.js).\n\nCo-authored-by: Claude Opus 5 <noreply@anthropic.com>",
-        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/332683dc518666d26e7e8a588b5c2c4384c011eb",
-        "date": "2026-09-04T13:51:24Z"
-      },
-      {
-        "message": "remove lock",
-        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/9fa58f5551b6966b980a54b8d72f45e9df602e89",
-        "date": "2021-07-21T09:24:22Z"
-      },
-      {
-        "message": "컨텐츠 업데이트",
-        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/0701059640062cd89b76e56b1f983a3085599f83",
-        "date": "2018-07-03T13:42:17Z"
-      },
-      {
-        "message": "테마 스크롤바 기능 수정 / 버튼 플립 이벤트 적용",
-        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/bb55f3540dc6149e16264167d431e3eb32b06944",
-        "date": "2018-07-03T13:42:00Z"
-      },
-      {
-        "message": "버그수정 테스트",
-        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/3e6a47fc7a6bb521f5eef437f07cc869d036396f",
-        "date": "2018-06-23T14:30:02Z"
-      },
-      {
-        "message": "애드센스 실험",
-        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/601cc9dee806c05ba7817e7cf654175d84c8aaed",
-        "date": "2018-06-23T14:06:34Z"
-      },
-      {
-        "message": "스크롤 반응속도 개선",
-        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/932df7840d9fc042519daeaac7fbcf2620a87797",
-        "date": "2018-06-23T13:42:34Z"
-      },
-      {
-        "message": "하단 광고 삭제",
-        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/4da0edbe9e2e23c78af6f253ae838f9de781297a",
-        "date": "2018-06-23T12:42:03Z"
-      },
-      {
-        "message": "애드센스 디버그",
-        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/e14ac2e3334c9c6104d2ce9bc13b42a98dcb3612",
-        "date": "2018-06-23T12:38:29Z"
-      },
-      {
-        "message": "애드센스 위치 변경",
-        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/6f2e295a1c4fcd84ace81a550d14e565d2b25dfd",
-        "date": "2018-06-23T12:31:10Z"
-      },
-      {
-        "message": "컨텐츠 업데이트",
-        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/9ad27377e8a544a853d4efd544a4dc68a4676f3c",
-        "date": "2018-06-23T12:30:53Z"
-      },
-      {
-        "message": "상단바 글자 크기 변경",
-        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/753a305fc08432d07b99936f55cf476ee2cc037e",
-        "date": "2018-06-23T11:53:05Z"
-      },
-      {
-        "message": "애드센스 위치 변경",
-        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/238f579e932133a378c33983496823d1f3843ce2",
-        "date": "2018-06-23T11:52:26Z"
-      },
-      {
-        "message": "코드블록 표현 개선",
-        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/cd40fed0f6a90ab0f000c1b8eca804bff278421d",
-        "date": "2018-06-23T10:29:10Z"
-      },
-      {
-        "message": "컨텐츠 수정",
-        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/7221a8c0b74cb7a65545b60245b2ff33a42ca1ac",
-        "date": "2018-06-23T06:57:48Z"
-      },
-      {
-        "message": "코드블록 기능 업데이트",
-        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/9dcd15e155787cbec546ef2f83a0ffe47386bc21",
-        "date": "2018-06-23T06:57:19Z"
-      },
-      {
-        "message": "코드블록 스크롤 테스트",
-        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/5c0715cf8953dff52c73341d4ed8a398564bcf42",
-        "date": "2018-06-22T18:42:15Z"
-      },
-      {
-        "message": "오류 수정",
-        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/9b7246ad8401f59213dc169749ce2aca1c43af34",
-        "date": "2018-06-22T16:51:42Z"
-      },
-      {
-        "message": "js 모듈화",
-        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/1f1de04b02950e1cd2da541f7ea70949922c36ab",
-        "date": "2018-06-22T16:48:31Z"
-      },
-      {
-        "message": "제외항목 수정",
-        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/b2a59d0c51b33598fd8d2f5e8b551f7fdc193387",
-        "date": "2018-06-22T16:45:59Z"
-      },
-      {
-        "message": "스크롤바 라이브러리 제거 (직접 구현)",
-        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/047c70d188e6230b93d21abb12db809a2604a50a",
-        "date": "2018-06-22T14:39:35Z"
-      },
-      {
-        "message": "저장소에 링크 추가",
-        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/4dda03018ca6224ea10d6eaf4f1b57547b75837d",
-        "date": "2018-06-22T14:36:50Z"
-      },
-      {
-        "message": "J쿼리 비동기 해제",
-        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/38b2743fbad97166f8100334a9c597b6d573b4fb",
-        "date": "2018-06-21T16:17:39Z"
-      },
-      {
-        "message": "애드센스 설정 변경",
-        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/bfe9106d2eef94a64b6461e2cd5bde146dbc8236",
-        "date": "2018-06-21T14:20:17Z"
-      },
-      {
-        "message": "컨텐츠 업데이트",
-        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/9ef9680b38476a037275a422bead71580ea13f1b",
-        "date": "2018-06-21T14:16:08Z"
-      },
-      {
-        "message": "레이아웃 최적화 및 SEO 태그 추가",
-        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/2229656b1b53b92494294939f63067cc9d379dec",
-        "date": "2018-06-21T14:15:26Z"
-      },
-      {
-        "message": "서치콘솔 등록 변경",
-        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/c6138650fa4215ae20843fb83c27add0ee23cdfc",
-        "date": "2018-06-21T07:35:32Z"
-      },
-      {
-        "message": "서치콘솔 등록",
-        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/eec8397665960c5d19cdcf4cb9347b03620a3e06",
-        "date": "2018-06-21T07:31:52Z"
-      },
-      {
-        "message": "기능추가: 사이트맵",
-        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/0509464be2b9669ea1e2b025c195f01de2c57add",
-        "date": "2018-06-21T07:29:36Z"
-      },
-      {
-        "message": "컨텐츠 업데이트",
-        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/fe01a00dd69ed57c71ecce6aa2f525cbd1aece76",
-        "date": "2018-06-21T07:28:40Z"
-      },
-      {
-        "message": "애드센스 변경을 위한 시험",
-        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/6628fd8abe665f6b12ee533f4ef472f999d3f316",
-        "date": "2018-06-21T05:34:10Z"
-      },
-      {
-        "message": "속성에 설명 추가",
-        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/0aecb9203a8052a35386547022d70a95dd1e4f5c",
-        "date": "2018-06-20T18:50:32Z"
-      },
-      {
-        "message": "컨텐츠 업데이트",
-        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/6ad64741609d84507ebb3c700b52c38f470d859b",
-        "date": "2018-06-20T18:50:00Z"
-      },
-      {
-        "message": "컨텐츠 업데이트",
-        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/1063b8046201c4552612f14ecfae87965ec9cc6f",
-        "date": "2018-06-20T17:14:46Z"
-      },
-      {
-        "message": "추가 스타일",
-        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/b0832799347623dce3be692a112a2bc5beca6448",
-        "date": "2018-06-20T17:14:23Z"
-      },
-      {
-        "message": "레이아웃 수정",
-        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/3f8301d735fcbbf1a8a7054ec8682bb30dd53fbb",
-        "date": "2018-06-20T17:13:55Z"
-      },
-      {
-        "message": "no message",
-        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/39af7f87957d5e9588bb5c9576166c4d2cde67d4",
-        "date": "2018-06-19T19:04:24Z"
-      },
-      {
-        "message": "Update _config.yml",
-        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/56e53d5aa2e6be3407a95b2e0e99cc437bc1212d",
-        "date": "2018-06-19T18:49:48Z"
-      },
-      {
-        "message": "Update _config.yml",
-        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/aee6db8f6363a1f3424f2dda4dcf6f39400f42ef",
-        "date": "2018-06-19T18:47:40Z"
-      },
-      {
-        "message": "fix url",
-        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/c029ad015fddc56de89018915c230244f2f2cd04",
-        "date": "2018-06-19T18:44:15Z"
-      },
-      {
-        "message": "pre-test",
-        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/0bf7008a1dfb6d751402a0e72e02f106e71824bc",
-        "date": "2018-06-19T18:41:35Z"
-      },
-      {
-        "message": "Initial commit",
-        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/ff7c950154fa4ca2e64e3deb3d785ed553796237",
-        "date": "2018-06-19T18:35:44Z"
-      }
-    ],
-    "languages": [
-      {
-        "size": 59878,
-        "name": "SCSS",
-        "color": "#c6538c"
-      },
-      {
-        "size": 9381,
-        "name": "JavaScript",
-        "color": "#f1e05a"
-      },
-      {
-        "size": 8670,
-        "name": "HTML",
-        "color": "#e34c26"
-      },
-      {
-        "size": 1107,
-        "name": "Ruby",
-        "color": "#701516"
-      }
-    ]
-  },
-  {
     "nameWithOwner": "soma0sd/soma0sd.github.io",
     "description": "GitHub Pages using GitHub GraphQL API",
     "createdAt": "2017-11-19T10:29:29Z",
     "updatedAt": "2026-11-08T21:07:33Z",
-    "pushedAt": "2026-11-22T21:08:02Z",
+    "pushedAt": "2026-11-29T21:08:29Z",
     "url": "https://github.com/soma0sd/soma0sd.github.io",
     "homepageUrl": "https://soma0sd.github.io/",
     "isArchived": false,
     "isPrivate": false,
-    "commits": 61,
+    "commits": 62,
     "commit": [
+      {
+        "message": "chore(data): refresh GitHub API data",
+        "url": "https://github.com/soma0sd/soma0sd.github.io/commit/95a7e0da3856099189aa8c1a55d2dde187e2601a",
+        "date": "2026-11-29T21:08:28Z"
+      },
       {
         "message": "chore(data): refresh GitHub API data",
         "url": "https://github.com/soma0sd/soma0sd.github.io/commit/b5a478bc0912a76e1961ce8462ef7d35d2e9e9a9",
@@ -1013,6 +807,257 @@
       },
       {
         "size": 74,
+        "name": "Ruby",
+        "color": "#701516"
+      }
+    ]
+  },
+  {
+    "nameWithOwner": "soma0sd/Jekyll.Webtextbook-note",
+    "description": "GitHub Pages를 위한 Jekyll용 테마를 제작하는 동안 배우고 느낀 것들을 정리한 문서입니다.",
+    "createdAt": "2018-06-19T18:35:43Z",
+    "updatedAt": "2026-09-04T13:53:50Z",
+    "pushedAt": "2026-11-24T05:16:36Z",
+    "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note",
+    "homepageUrl": null,
+    "isArchived": false,
+    "isPrivate": false,
+    "commits": 43,
+    "commit": [
+      {
+        "message": "Lock Jekyll build to patched Ruby dependencies",
+        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/893a114a356f99887d3b0495de029db08c8f71a1",
+        "date": "2026-11-24T02:16:12Z"
+      },
+      {
+        "message": "fix(security): upgrade bundled jQuery 3.3.1 -> 3.7.1 (#2)\n\njs/jquery-3.3.1.min.js is served directly by the site and is affected by\nthe jQuery XSS advisory fixed in 3.4.0 (GHSA-6c3j-c64m-qhgq): passing\nHTML from an untrusted source to DOM manipulation methods could execute\nuntrusted code even after sanitisation.\n\nReplaced the vendored copy with 3.7.1 from code.jquery.com and updated\nthe single reference in _layouts/default.html. 3.7.x is API-compatible\nwith 3.3 for the usage here (document.js, jQuery.S0.scrollbar.js,\nlayout-control.js, layout-topbar.js).\n\nCo-authored-by: Claude Opus 5 <noreply@anthropic.com>",
+        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/332683dc518666d26e7e8a588b5c2c4384c011eb",
+        "date": "2026-09-04T13:51:24Z"
+      },
+      {
+        "message": "remove lock",
+        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/9fa58f5551b6966b980a54b8d72f45e9df602e89",
+        "date": "2021-07-21T09:24:22Z"
+      },
+      {
+        "message": "컨텐츠 업데이트",
+        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/0701059640062cd89b76e56b1f983a3085599f83",
+        "date": "2018-07-03T13:42:17Z"
+      },
+      {
+        "message": "테마 스크롤바 기능 수정 / 버튼 플립 이벤트 적용",
+        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/bb55f3540dc6149e16264167d431e3eb32b06944",
+        "date": "2018-07-03T13:42:00Z"
+      },
+      {
+        "message": "버그수정 테스트",
+        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/3e6a47fc7a6bb521f5eef437f07cc869d036396f",
+        "date": "2018-06-23T14:30:02Z"
+      },
+      {
+        "message": "애드센스 실험",
+        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/601cc9dee806c05ba7817e7cf654175d84c8aaed",
+        "date": "2018-06-23T14:06:34Z"
+      },
+      {
+        "message": "스크롤 반응속도 개선",
+        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/932df7840d9fc042519daeaac7fbcf2620a87797",
+        "date": "2018-06-23T13:42:34Z"
+      },
+      {
+        "message": "하단 광고 삭제",
+        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/4da0edbe9e2e23c78af6f253ae838f9de781297a",
+        "date": "2018-06-23T12:42:03Z"
+      },
+      {
+        "message": "애드센스 디버그",
+        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/e14ac2e3334c9c6104d2ce9bc13b42a98dcb3612",
+        "date": "2018-06-23T12:38:29Z"
+      },
+      {
+        "message": "애드센스 위치 변경",
+        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/6f2e295a1c4fcd84ace81a550d14e565d2b25dfd",
+        "date": "2018-06-23T12:31:10Z"
+      },
+      {
+        "message": "컨텐츠 업데이트",
+        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/9ad27377e8a544a853d4efd544a4dc68a4676f3c",
+        "date": "2018-06-23T12:30:53Z"
+      },
+      {
+        "message": "상단바 글자 크기 변경",
+        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/753a305fc08432d07b99936f55cf476ee2cc037e",
+        "date": "2018-06-23T11:53:05Z"
+      },
+      {
+        "message": "애드센스 위치 변경",
+        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/238f579e932133a378c33983496823d1f3843ce2",
+        "date": "2018-06-23T11:52:26Z"
+      },
+      {
+        "message": "코드블록 표현 개선",
+        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/cd40fed0f6a90ab0f000c1b8eca804bff278421d",
+        "date": "2018-06-23T10:29:10Z"
+      },
+      {
+        "message": "컨텐츠 수정",
+        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/7221a8c0b74cb7a65545b60245b2ff33a42ca1ac",
+        "date": "2018-06-23T06:57:48Z"
+      },
+      {
+        "message": "코드블록 기능 업데이트",
+        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/9dcd15e155787cbec546ef2f83a0ffe47386bc21",
+        "date": "2018-06-23T06:57:19Z"
+      },
+      {
+        "message": "코드블록 스크롤 테스트",
+        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/5c0715cf8953dff52c73341d4ed8a398564bcf42",
+        "date": "2018-06-22T18:42:15Z"
+      },
+      {
+        "message": "오류 수정",
+        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/9b7246ad8401f59213dc169749ce2aca1c43af34",
+        "date": "2018-06-22T16:51:42Z"
+      },
+      {
+        "message": "js 모듈화",
+        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/1f1de04b02950e1cd2da541f7ea70949922c36ab",
+        "date": "2018-06-22T16:48:31Z"
+      },
+      {
+        "message": "제외항목 수정",
+        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/b2a59d0c51b33598fd8d2f5e8b551f7fdc193387",
+        "date": "2018-06-22T16:45:59Z"
+      },
+      {
+        "message": "스크롤바 라이브러리 제거 (직접 구현)",
+        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/047c70d188e6230b93d21abb12db809a2604a50a",
+        "date": "2018-06-22T14:39:35Z"
+      },
+      {
+        "message": "저장소에 링크 추가",
+        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/4dda03018ca6224ea10d6eaf4f1b57547b75837d",
+        "date": "2018-06-22T14:36:50Z"
+      },
+      {
+        "message": "J쿼리 비동기 해제",
+        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/38b2743fbad97166f8100334a9c597b6d573b4fb",
+        "date": "2018-06-21T16:17:39Z"
+      },
+      {
+        "message": "애드센스 설정 변경",
+        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/bfe9106d2eef94a64b6461e2cd5bde146dbc8236",
+        "date": "2018-06-21T14:20:17Z"
+      },
+      {
+        "message": "컨텐츠 업데이트",
+        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/9ef9680b38476a037275a422bead71580ea13f1b",
+        "date": "2018-06-21T14:16:08Z"
+      },
+      {
+        "message": "레이아웃 최적화 및 SEO 태그 추가",
+        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/2229656b1b53b92494294939f63067cc9d379dec",
+        "date": "2018-06-21T14:15:26Z"
+      },
+      {
+        "message": "서치콘솔 등록 변경",
+        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/c6138650fa4215ae20843fb83c27add0ee23cdfc",
+        "date": "2018-06-21T07:35:32Z"
+      },
+      {
+        "message": "서치콘솔 등록",
+        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/eec8397665960c5d19cdcf4cb9347b03620a3e06",
+        "date": "2018-06-21T07:31:52Z"
+      },
+      {
+        "message": "기능추가: 사이트맵",
+        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/0509464be2b9669ea1e2b025c195f01de2c57add",
+        "date": "2018-06-21T07:29:36Z"
+      },
+      {
+        "message": "컨텐츠 업데이트",
+        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/fe01a00dd69ed57c71ecce6aa2f525cbd1aece76",
+        "date": "2018-06-21T07:28:40Z"
+      },
+      {
+        "message": "애드센스 변경을 위한 시험",
+        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/6628fd8abe665f6b12ee533f4ef472f999d3f316",
+        "date": "2018-06-21T05:34:10Z"
+      },
+      {
+        "message": "속성에 설명 추가",
+        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/0aecb9203a8052a35386547022d70a95dd1e4f5c",
+        "date": "2018-06-20T18:50:32Z"
+      },
+      {
+        "message": "컨텐츠 업데이트",
+        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/6ad64741609d84507ebb3c700b52c38f470d859b",
+        "date": "2018-06-20T18:50:00Z"
+      },
+      {
+        "message": "컨텐츠 업데이트",
+        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/1063b8046201c4552612f14ecfae87965ec9cc6f",
+        "date": "2018-06-20T17:14:46Z"
+      },
+      {
+        "message": "추가 스타일",
+        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/b0832799347623dce3be692a112a2bc5beca6448",
+        "date": "2018-06-20T17:14:23Z"
+      },
+      {
+        "message": "레이아웃 수정",
+        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/3f8301d735fcbbf1a8a7054ec8682bb30dd53fbb",
+        "date": "2018-06-20T17:13:55Z"
+      },
+      {
+        "message": "no message",
+        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/39af7f87957d5e9588bb5c9576166c4d2cde67d4",
+        "date": "2018-06-19T19:04:24Z"
+      },
+      {
+        "message": "Update _config.yml",
+        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/56e53d5aa2e6be3407a95b2e0e99cc437bc1212d",
+        "date": "2018-06-19T18:49:48Z"
+      },
+      {
+        "message": "Update _config.yml",
+        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/aee6db8f6363a1f3424f2dda4dcf6f39400f42ef",
+        "date": "2018-06-19T18:47:40Z"
+      },
+      {
+        "message": "fix url",
+        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/c029ad015fddc56de89018915c230244f2f2cd04",
+        "date": "2018-06-19T18:44:15Z"
+      },
+      {
+        "message": "pre-test",
+        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/0bf7008a1dfb6d751402a0e72e02f106e71824bc",
+        "date": "2018-06-19T18:41:35Z"
+      },
+      {
+        "message": "Initial commit",
+        "url": "https://github.com/soma0sd/Jekyll.Webtextbook-note/commit/ff7c950154fa4ca2e64e3deb3d785ed553796237",
+        "date": "2018-06-19T18:35:44Z"
+      }
+    ],
+    "languages": [
+      {
+        "size": 59878,
+        "name": "SCSS",
+        "color": "#c6538c"
+      },
+      {
+        "size": 9381,
+        "name": "JavaScript",
+        "color": "#f1e05a"
+      },
+      {
+        "size": 8670,
+        "name": "HTML",
+        "color": "#e34c26"
+      },
+      {
+        "size": 1107,
         "name": "Ruby",
         "color": "#701516"
       }

@@ -20,16 +20,16 @@
     "color": "#555555"
   },
   "TypeScript": {
-    "size": 507875,
+    "size": 512474,
     "color": "#3178c6"
+  },
+  "Rust": {
+    "size": 408555,
+    "color": "#dea584"
   },
   "SCSS": {
     "size": 406611,
     "color": "#c6538c"
-  },
-  "Rust": {
-    "size": 383984,
-    "color": "#dea584"
   },
   "Cuda": {
     "size": 285727,
@@ -44,7 +44,7 @@
     "color": "#DA5B0B"
   },
   "Svelte": {
-    "size": 139067,
+    "size": 162674,
     "color": "#ff3e00"
   },
   "CMake": {
