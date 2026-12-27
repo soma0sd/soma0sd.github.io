@@ -16,6 +16,568 @@
         "totalCount": 19,
         "nodes": [
           {
+            "nameWithOwner": "soma0sd/Tistory-Simple-Skin",
+            "description": null,
+            "createdAt": "2021-12-14T10:15:29Z",
+            "updatedAt": "2026-10-26T05:28:15Z",
+            "pushedAt": "2026-12-24T08:51:06Z",
+            "url": "https://github.com/soma0sd/Tistory-Simple-Skin",
+            "homepageUrl": null,
+            "isArchived": false,
+            "isPrivate": false,
+            "object": {
+              "history": {
+                "nodes": [
+                  {
+                    "message": "chore(deps): bump http-proxy-middleware from 2.0.10 to 2.0.12 (#34)\n\nBumps [http-proxy-middleware](https://github.com/chimurai/http-proxy-middleware) from 2.0.10 to 2.0.12.\n- [Release notes](https://github.com/chimurai/http-proxy-middleware/releases)\n- [Changelog](https://github.com/chimurai/http-proxy-middleware/blob/v2.0.12/CHANGELOG.md)\n- [Commits](https://github.com/chimurai/http-proxy-middleware/compare/v2.0.10...v2.0.12)\n\n---\nupdated-dependencies:\n- dependency-name: http-proxy-middleware\n  dependency-version: 2.0.12\n  dependency-type: indirect\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+                    "url": "https://github.com/soma0sd/Tistory-Simple-Skin/commit/0418df28c53a5b079a6172ae48f272abfc1f024f",
+                    "committedDate": "2026-12-04T06:58:00Z"
+                  },
+                  {
+                    "message": "fix(deps): resolve remaining medium security alerts",
+                    "url": "https://github.com/soma0sd/Tistory-Simple-Skin/commit/c410a4bd0c70bcf89d29c5639aa9e45812e6dc9a",
+                    "committedDate": "2026-11-24T10:44:40Z"
+                  },
+                  {
+                    "message": "fix(build): make clean Tidory production builds reproducible",
+                    "url": "https://github.com/soma0sd/Tistory-Simple-Skin/commit/24dbed0962a56cb72aa4a3136657d6211b882ce5",
+                    "committedDate": "2026-11-24T05:14:53Z"
+                  },
+                  {
+                    "message": "fix(deps): remediate Tistory skin security audit findings",
+                    "url": "https://github.com/soma0sd/Tistory-Simple-Skin/commit/2343d685582f85836a433c3924c620d0ae579906",
+                    "committedDate": "2026-11-24T02:16:22Z"
+                  },
+                  {
+                    "message": "Bump follow-redirects from 1.16.0 to 1.16.1 (#27)\n\nBumps [follow-redirects](https://github.com/follow-redirects/follow-redirects) from 1.16.0 to 1.16.1.\n- [Release notes](https://github.com/follow-redirects/follow-redirects/releases)\n- [Commits](https://github.com/follow-redirects/follow-redirects/compare/v1.16.0...v1.16.1)\n\n---\nupdated-dependencies:\n- dependency-name: follow-redirects\n  dependency-version: 1.16.1\n  dependency-type: indirect\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>\nCo-authored-by: Jin SeungWan <soma0sd@gmail.com>",
+                    "url": "https://github.com/soma0sd/Tistory-Simple-Skin/commit/874c1cade2dcaff261407aa981919824e72ee04c",
+                    "committedDate": "2026-10-26T05:28:10Z"
+                  },
+                  {
+                    "message": "Bump undici from 7.29.0 to 7.30.1 (#30)\n\nBumps [undici](https://github.com/nodejs/undici) from 7.29.0 to 7.30.1.\n- [Release notes](https://github.com/nodejs/undici/releases)\n- [Commits](https://github.com/nodejs/undici/compare/v7.29.0...v7.30.1)\n\n---\nupdated-dependencies:\n- dependency-name: undici\n  dependency-version: 7.30.1\n  dependency-type: indirect\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+                    "url": "https://github.com/soma0sd/Tistory-Simple-Skin/commit/87c1a83df510da141d2b0c8458aa4b5422192a31",
+                    "committedDate": "2026-10-26T05:27:21Z"
+                  },
+                  {
+                    "message": "ci: run Tidory build workflow on Node 22 (#28)\n\nThe workflow pinned Node 12, which fails to parse the current dependency\ntree (SyntaxError: Unexpected token '?' in node_modules/commander) and\ncannot install undici 7.30 (engines >=20.18.1). Bump to Node 22 (LTS).\n\nCo-authored-by: soma0sd <13076492+soma0sd@users.noreply.github.com>\nCo-authored-by: Claude Sonnet 5.5 <noreply@anthropic.com>",
+                    "url": "https://github.com/soma0sd/Tistory-Simple-Skin/commit/9d2c195f2d561ca23911b31fb37bf32f0c39d3c9",
+                    "committedDate": "2026-10-26T05:21:14Z"
+                  },
+                  {
+                    "message": "chore: stop tracking .env (#21)\n\n.env was committed to this public repository. The file is empty, so\nnothing leaked, but it was not listed in .gitignore - the next time it\nholds a Tistory token or any other credential it would be published\nalong with it.\n\nRemoved from the index (the working copy is untouched) and added to\n.gitignore next to tidory.config.js, which is ignored for the same\nreason.\n\nCo-authored-by: Claude Opus 5 <noreply@anthropic.com>",
+                    "url": "https://github.com/soma0sd/Tistory-Simple-Skin/commit/f08f43f05b6b092efbeccfa8548333eeb3de76f0",
+                    "committedDate": "2026-09-04T14:02:58Z"
+                  },
+                  {
+                    "message": "chore(deps): update toolchain and re-resolve package-lock (#20)\n\n`npm install` could not even resolve the tree: eslint was pinned at ^6.8.0\nwhile eslint-config-standard ^17 requires eslint ^8.0.1, so the lockfile had\nbeen frozen since 2022 with 100 open Dependabot alerts (7 critical, 46 high).\n\n- eslint 6 -> 8.57.1, the last release that still reads .eslintrc.yml, so\n  the existing config needs no rewrite.\n- eslint-plugin-node -> eslint-plugin-n 16 (the maintained successor, and\n  what eslint-config-standard 17 declares as a peer).\n- Drop eslint-loader (deprecated in favour of eslint-webpack-plugin) and\n  eslint-plugin-standard (folded into eslint-config-standard since 16).\n- typescript 4.6 -> 5.9, sass 1.51 -> 1.104, concurrently 7 -> 9,\n  autoprefixer, pug-lint and tidory to current.\n\nnpm audit: 79 -> 9 findings, 0 critical. The remainder are transitive\nthrough tidory 8.4.3 (copy-webpack-plugin, webpack-dev-server -> sockjs,\nexpress -> qs) and cannot be fixed from this repository.\n\nCo-authored-by: Claude Opus 5 <noreply@anthropic.com>",
+                    "url": "https://github.com/soma0sd/Tistory-Simple-Skin/commit/1622f9097727c7250e7785a857fa92c705e222b0",
+                    "committedDate": "2026-09-04T13:47:18Z"
+                  },
+                  {
+                    "message": "Bump shelljs from 0.8.4 to 0.8.5\n\nBumps [shelljs](https://github.com/shelljs/shelljs) from 0.8.4 to 0.8.5.\n- [Release notes](https://github.com/shelljs/shelljs/releases)\n- [Changelog](https://github.com/shelljs/shelljs/blob/master/CHANGELOG.md)\n- [Commits](https://github.com/shelljs/shelljs/compare/v0.8.4...v0.8.5)\n\n---\nupdated-dependencies:\n- dependency-name: shelljs\n  dependency-type: indirect\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+                    "url": "https://github.com/soma0sd/Tistory-Simple-Skin/commit/bd72167e0cc7c5877bb3267c1040514dfe05aa99",
+                    "committedDate": "2022-05-16T01:39:43Z"
+                  },
+                  {
+                    "message": "change styles and tag page",
+                    "url": "https://github.com/soma0sd/Tistory-Simple-Skin/commit/932dd49af7325062f994c8ebbb526ed3b718baa7",
+                    "committedDate": "2022-05-16T01:05:58Z"
+                  },
+                  {
+                    "message": "mod) dev console",
+                    "url": "https://github.com/soma0sd/Tistory-Simple-Skin/commit/c2ba2f1f7a8dc7720747215f04a280fe43e56f5c",
+                    "committedDate": "2022-05-16T01:05:58Z"
+                  },
+                  {
+                    "message": "script update",
+                    "url": "https://github.com/soma0sd/Tistory-Simple-Skin/commit/5654532fd306a84aa9365d960901143039355d39",
+                    "committedDate": "2022-05-16T01:05:58Z"
+                  },
+                  {
+                    "message": "script update",
+                    "url": "https://github.com/soma0sd/Tistory-Simple-Skin/commit/02fa00f1cc5bdaaba0ad25c975899d6247cab9dc",
+                    "committedDate": "2022-05-16T01:05:58Z"
+                  },
+                  {
+                    "message": "change styles",
+                    "url": "https://github.com/soma0sd/Tistory-Simple-Skin/commit/3ce61214574b12b39d5c43c92ebfc111e493b481",
+                    "committedDate": "2022-05-16T01:05:58Z"
+                  },
+                  {
+                    "message": "change Structure",
+                    "url": "https://github.com/soma0sd/Tistory-Simple-Skin/commit/27659c2e69ad58c0e516db59c1cfb02554f3c1dc",
+                    "committedDate": "2022-05-16T01:05:58Z"
+                  },
+                  {
+                    "message": "add sass and typescript",
+                    "url": "https://github.com/soma0sd/Tistory-Simple-Skin/commit/0d2db192fd90ce6e1960d78719c6ffbb70b00d11",
+                    "committedDate": "2022-05-16T01:05:58Z"
+                  },
+                  {
+                    "message": "fix readme",
+                    "url": "https://github.com/soma0sd/Tistory-Simple-Skin/commit/01159f1859d43bca780c3bad2f2798fbfbc7738b",
+                    "committedDate": "2021-12-19T13:43:14Z"
+                  },
+                  {
+                    "message": "add new colorsets",
+                    "url": "https://github.com/soma0sd/Tistory-Simple-Skin/commit/0e7575997e5c87aaf30d3141661480375ea3de9c",
+                    "committedDate": "2021-12-19T13:26:39Z"
+                  },
+                  {
+                    "message": "comments add scripts",
+                    "url": "https://github.com/soma0sd/Tistory-Simple-Skin/commit/6d6ad042d24ebead598f8c3d5756f0091ab3d627",
+                    "committedDate": "2021-12-19T13:26:39Z"
+                  },
+                  {
+                    "message": "git flow fix",
+                    "url": "https://github.com/soma0sd/Tistory-Simple-Skin/commit/3e4f0efed0e8a56fea98ec16e5b67a4c981fe408",
+                    "committedDate": "2021-12-19T13:26:39Z"
+                  },
+                  {
+                    "message": "Merge pull request #1 from soma0sd/v1.0\n\nv1.0 version init",
+                    "url": "https://github.com/soma0sd/Tistory-Simple-Skin/commit/99945349b77cc39a6d4a99b0ceb0c0a68540268e",
+                    "committedDate": "2021-12-15T13:11:16Z"
+                  },
+                  {
+                    "message": "do not linting",
+                    "url": "https://github.com/soma0sd/Tistory-Simple-Skin/commit/bb0ac3d26f544daa9342ebebbd06094601b49c22",
+                    "committedDate": "2021-12-15T13:09:56Z"
+                  },
+                  {
+                    "message": "version init",
+                    "url": "https://github.com/soma0sd/Tistory-Simple-Skin/commit/f185d0bc758067dd840f4d21769019f901582032",
+                    "committedDate": "2021-12-15T13:05:29Z"
+                  },
+                  {
+                    "message": "Initial commit",
+                    "url": "https://github.com/soma0sd/Tistory-Simple-Skin/commit/ab5a7b2ec56772dcbd56d090275c291aa6fa78ec",
+                    "committedDate": "2021-12-14T10:15:32Z"
+                  }
+                ],
+                "totalCount": 25
+              }
+            },
+            "languages": {
+              "edges": [
+                {
+                  "size": 10342,
+                  "node": {
+                    "name": "Pug",
+                    "color": "#a86454"
+                  }
+                },
+                {
+                  "size": 7932,
+                  "node": {
+                    "name": "SCSS",
+                    "color": "#c6538c"
+                  }
+                },
+                {
+                  "size": 5244,
+                  "node": {
+                    "name": "JavaScript",
+                    "color": "#f1e05a"
+                  }
+                },
+                {
+                  "size": 3595,
+                  "node": {
+                    "name": "TypeScript",
+                    "color": "#3178c6"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "nameWithOwner": "soma0sd/soma0sd.github.io",
+            "description": "GitHub Pages using GitHub GraphQL API",
+            "createdAt": "2017-11-19T10:29:29Z",
+            "updatedAt": "2026-11-08T21:07:33Z",
+            "pushedAt": "2026-12-20T21:08:02Z",
+            "url": "https://github.com/soma0sd/soma0sd.github.io",
+            "homepageUrl": "https://soma0sd.github.io/",
+            "isArchived": false,
+            "isPrivate": false,
+            "object": {
+              "history": {
+                "nodes": [
+                  {
+                    "message": "chore(data): refresh GitHub API data",
+                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/e7ed35787b702249953d8940346f32e4e5c0fab6",
+                    "committedDate": "2026-12-20T21:08:01Z"
+                  },
+                  {
+                    "message": "chore(data): refresh GitHub API data",
+                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/3c92338cce4fc8f97f0fccfcb43cec9282547326",
+                    "committedDate": "2026-12-13T21:09:46Z"
+                  },
+                  {
+                    "message": "feat: 프로필 목록에 개인 사이트 링크 추가",
+                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/aef5a774af36ef857d74fdf9f1e8af76d7f674a0",
+                    "committedDate": "2026-12-09T05:23:07Z"
+                  },
+                  {
+                    "message": "chore(data): refresh GitHub API data",
+                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/13a2a7fe9e8d78329fee9d5fd8bef81e09e04806",
+                    "committedDate": "2026-12-06T21:08:20Z"
+                  },
+                  {
+                    "message": "chore(data): refresh GitHub API data",
+                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/95a7e0da3856099189aa8c1a55d2dde187e2601a",
+                    "committedDate": "2026-11-29T21:08:28Z"
+                  },
+                  {
+                    "message": "chore(data): refresh GitHub API data",
+                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/b5a478bc0912a76e1961ce8462ef7d35d2e9e9a9",
+                    "committedDate": "2026-11-22T21:08:01Z"
+                  },
+                  {
+                    "message": "chore(data): refresh GitHub API data",
+                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/a3ddb9469ceaa4e76f38444d4d2950a0423d3a71",
+                    "committedDate": "2026-11-15T21:07:44Z"
+                  },
+                  {
+                    "message": "Merge pull request #12 from soma0sd/dependabot/bundler/github-pages-233\n\nBump github-pages from 232 to 233",
+                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/f971fa1456862b49c361a2e0d0c24a39d92c3c38",
+                    "committedDate": "2026-11-13T07:33:13Z"
+                  },
+                  {
+                    "message": "Bump github-pages from 232 to 233\n\nBumps [github-pages](https://github.com/github/pages-gem) from 232 to 233.\n- [Release notes](https://github.com/github/pages-gem/releases)\n- [Commits](https://github.com/github/pages-gem/compare/v232...v233)\n\n---\nupdated-dependencies:\n- dependency-name: github-pages\n  dependency-version: '233'\n  dependency-type: direct:development\n  update-type: version-update:semver-major\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/5338b37a5ee8f2ce07ee8e7c045f1aa835de6ab8",
+                    "committedDate": "2026-11-13T07:25:53Z"
+                  },
+                  {
+                    "message": "Merge pull request #13 from soma0sd/dependabot/bundler/activesupport-8.1.4.1\n\nBump activesupport from 8.1.3.1 to 8.1.4.1",
+                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/abc2496d26788aae4dc2a78480ca23f03d9b42a3",
+                    "committedDate": "2026-11-13T07:24:00Z"
+                  },
+                  {
+                    "message": "Bump activesupport from 8.1.3.1 to 8.1.4.1\n\nBumps [activesupport](https://github.com/rails/rails) from 8.1.3.1 to 8.1.4.1.\n- [Release notes](https://github.com/rails/rails/releases)\n- [Changelog](https://github.com/rails/rails/blob/v8.1.4.1/activesupport/CHANGELOG.md)\n- [Commits](https://github.com/rails/rails/compare/v8.1.3.1...v8.1.4.1)\n\n---\nupdated-dependencies:\n- dependency-name: activesupport\n  dependency-version: 8.1.4.1\n  dependency-type: indirect\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/945359ea4b9f4d6d609579916472323013bdee95",
+                    "committedDate": "2026-11-10T22:48:03Z"
+                  },
+                  {
+                    "message": "chore(data): refresh GitHub API data",
+                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/e9a41d3f3f69d77f390c7538d65bea3795b9e2a4",
+                    "committedDate": "2026-11-08T21:07:28Z"
+                  },
+                  {
+                    "message": "Bump actions/setup-python from 5 to 7 (#11)\n\nBumps [actions/setup-python](https://github.com/actions/setup-python) from 5 to 7.\n- [Release notes](https://github.com/actions/setup-python/releases)\n- [Commits](https://github.com/actions/setup-python/compare/v5...v7)\n\n---\nupdated-dependencies:\n- dependency-name: actions/setup-python\n  dependency-version: '7'\n  dependency-type: direct:production\n  update-type: version-update:semver-major\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/172337ba00ee88ed73e868bacd414e5fab9f4a47",
+                    "committedDate": "2026-11-03T06:46:32Z"
+                  },
+                  {
+                    "message": "chore(data): refresh GitHub API data",
+                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/b4b977b3c4b028fa73da82188adc5311480608b1",
+                    "committedDate": "2026-11-01T21:08:00Z"
+                  },
+                  {
+                    "message": "chore(data): refresh GitHub API data",
+                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/8c47d2a824a737e0f62899636aa4a1a058733875",
+                    "committedDate": "2026-10-25T21:11:41Z"
+                  },
+                  {
+                    "message": "chore(data): refresh GitHub API data",
+                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/e6fcbc2217db5eebb9ef809662515287bca44a21",
+                    "committedDate": "2026-10-18T21:11:32Z"
+                  },
+                  {
+                    "message": "chore(data): refresh GitHub API data",
+                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/8690f8c75d574e7f6245ca643653668eb574c0ed",
+                    "committedDate": "2026-10-11T21:13:12Z"
+                  },
+                  {
+                    "message": "chore(data): refresh GitHub API data",
+                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/1caa338b6472e87c1ff3e8d18f34631d191c8df0",
+                    "committedDate": "2026-10-04T21:25:00Z"
+                  },
+                  {
+                    "message": "chore(data): refresh GitHub API data",
+                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/c7e1be463b110f5b58446c8e32ee7c98625f6b8f",
+                    "committedDate": "2026-09-27T21:13:01Z"
+                  },
+                  {
+                    "message": "chore(data): refresh GitHub API data",
+                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/31c1de27116528d86fd8ff98762583620fe53ae5",
+                    "committedDate": "2026-09-20T21:12:25Z"
+                  },
+                  {
+                    "message": "chore(data): refresh GitHub API data",
+                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/805516fad86df46701b19c64f032092cf9ac4fd5",
+                    "committedDate": "2026-09-13T21:11:47Z"
+                  },
+                  {
+                    "message": "chore(data): refresh GitHub API data",
+                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/3265063057fb57fd9499204d02650bdba6065276",
+                    "committedDate": "2026-09-07T01:39:28Z"
+                  },
+                  {
+                    "message": "build: primer 테마 비활성화 및 Gemfile.lock 재생성\n\n`github-pages` gem 이 `jekyll-theme-primer` 를 기본 테마로 끼워 넣어, 어느\n페이지도 참조하지 않는 `assets/css/style.css`(76KB)가 매 빌드 배포됐다. 자체\n레이아웃만 쓰므로 빈 `theme:` 키로 테마를 껐다(gem 이 공식 지원하는 경로다).\n\n빌드 산출물을 점검하다 루트의 `AGENTS.md` 가 페이지로 렌더돼 배포 대상에\n들어가는 것을 확인해 `exclude` 에 추가했다.\n\n`Gemfile.lock` 은 통째로 재생성했다. gem 버전 변동은 없고(github-pages 232),\n로컬·CI 양쪽 플랫폼과 bundler 4.x 의 CHECKSUMS 절이 들어갔다.\n\nCo-Authored-By: Claude Opus 5 <noreply@anthropic.com>",
+                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/922888a4440d1eaeef7e75af9ee2e0d6d6b7d8ce",
+                    "committedDate": "2026-09-07T01:20:27Z"
+                  },
+                  {
+                    "message": "ci: 주간 GitHub 데이터 수집 워크플로 추가\n\n`_data/github/*.json` 을 손으로 갱신하던 것을 자동화한다. 매주 월요일 06:00 KST\n에 수집하고, 변경이 있을 때만 커밋·푸시한다(푸시가 곧 Pages 재빌드다).\n\n기본값은 자동 발급되는 `GITHUB_TOKEN` 이며, 별도 PAT 가 필요하면 저장소 시크릿\n`GH_DATA_TOKEN` 을 만들면 그쪽이 우선한다.\n\nCo-Authored-By: Claude Opus 5 <noreply@anthropic.com>",
+                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/caecf5ce74782729d1a573b2ee8de8d37ee8104f",
+                    "committedDate": "2026-09-07T01:20:27Z"
+                  },
+                  {
+                    "message": "chore(data): GitHub 데이터 갱신\n\n마지막 수집이 2022-05 라 화면이 계정 현황과 어긋나 있었다. 저장소 15개에서\n19개로, 언어 통계와 커밋 목록도 함께 갱신했다.\n\nCo-Authored-By: Claude Opus 5 <noreply@anthropic.com>",
+                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/4a987334ed71eeea6fd90a9ff3a438c2821d9a44",
+                    "committedDate": "2026-09-07T01:20:27Z"
+                  },
+                  {
+                    "message": "refactor(data): GraphQL 쿼리를 user(login:) 로 전환\n\n`viewer` 는 인증 주체의 데이터를 돌려주므로 개인 액세스 토큰이 반드시 필요했다.\n공개 데이터만 쓰는데도 PAT 를 저장소 시크릿에 넣어야 하는 구조라, 조회 대상을\n`user(login: $login)` 으로 바꿔 GitHub Actions 가 자동 발급하는 `GITHUB_TOKEN`\n으로도 수집이 되게 했다.\n\n- 계정 이름은 환경변수 `GITHUB_LOGIN`(기본 `soma0sd`)으로 덮어쓸 수 있다.\n- `Authorization` 헤더를 `bearer` 스킴으로 맞췄다.\n- 커밋 이력 조회에 `first: 100` 을 명시해 기존 수집 결과와 동일하게 유지했다.\n- 의존성을 `python/requirements.txt` 로 고정했다.\n\nCo-Authored-By: Claude Opus 5 <noreply@anthropic.com>",
+                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/1facac6bcb1c8d44a9454c0da29e475f0a87c126",
+                    "committedDate": "2026-09-07T01:20:27Z"
+                  },
+                  {
+                    "message": "사이트 전면 개편: 보안 강화, 인디고 라이트/다크 테마, 투톤 SVG 아이콘\n\n보안\n- Liquid 데이터 출력 전면 escape. 외부 기여자가 쓴 커밋 메시지가 원문 그대로\n  렌더되어 `<support@github.com>` 같은 문자열이 태그로 파싱되던 문제 해결\n- homepageUrl 을 http/https 접두 검사 후에만 링크로 변환. 빈 문자열이 참으로\n  취급돼 href=\"\" 인 죽은 링크가 생기던 문제 해결\n- 외부 CDN(normalize, Google Fonts, Material Icons, devicon) 의존성 제거 후\n  Content-Security-Policy 메타 적용. 인라인 onclick 제거\n- 미참조 temp.json 삭제(공개 배포되던 2022-05 메타데이터 덤프)\n- _config.yml exclude 로 python, tsconfig, package 파일의 공개 배포 차단\n- get_github_api.py: 공개 저장소만 조회, 요청 타임아웃, UTF-8 인코딩 명시,\n  GITHUB_TOKEN 환경변수 지원, GraphQL 오류 검사\n\n레이아웃, UI/UX\n- 레이아웃을 뼈대(default)와 본문(home) 2단으로 분리. 404 가 첫 화면 전체를\n  그린 뒤 맨 아래에 문구만 붙던 구조 해결\n- 프로필 중앙 정렬을 absolute 에서 flex 로 변경(내용이 길면 잘리던 문제)\n- 커밋 목록을 네이티브 details 로 교체. 자바스크립트 없이 동작하고 max-height\n  클리핑도 사라짐. 커밋 메시지는 첫 줄만 표시\n- 저장소 카드 반응형 2열, 보관 배지, 설명 없는 저장소 안내\n- 접근성: 단일 h1, main 랜드마크, 건너뛰기 링크, 포커스 표시 복원,\n  본문 대비 4.5:1 이상 확보\n\n테마, 아이콘\n- 인디고 색상 토큰 도입. 라이트 #3949AB, 다크 #A5B0E8\n- 라이트/다크 지원, 기본값은 시스템 설정. 첫 페인트 전 적용해 깜빡임 없음\n- 아이콘 전체를 투톤 SVG 스프라이트로 교체(_includes/icons.html)\n\n프로필 표시\n- _config.yml 의 profile 키로 한국어 이름, 소속, 직급 지정\n- seo 제목이 길어지지 않도록 tagline 을 description 과 분리\n\n기타\n- TypeScript 빌드 재현성을 위한 package.json 추가\n- Gemfile.lock 에 x64-mingw-ucrt 플랫폼 추가(윈도우 로컬 빌드용, gem 버전 변동 없음)\n\nRuby 3.3 + github-pages 232 로 로컬 정식 빌드하여 확인함.\n\nCo-Authored-By: Claude Opus 5 <noreply@anthropic.com>",
+                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/bb28a52699e6cdb9c6d289857bb98b036c3faf2b",
+                    "committedDate": "2026-09-06T13:24:25Z"
+                  },
+                  {
+                    "message": "Bump actions/checkout from 4 to 7 (#10)\n\nBumps [actions/checkout](https://github.com/actions/checkout) from 4 to 7.\n- [Release notes](https://github.com/actions/checkout/releases)\n- [Changelog](https://github.com/actions/checkout/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/actions/checkout/compare/v4...v7)\n\n---\nupdated-dependencies:\n- dependency-name: actions/checkout\n  dependency-version: '7'\n  dependency-type: direct:production\n  update-type: version-update:semver-major\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/5e8241caffaf3b3fe694a456467664a5ea15cc32",
+                    "committedDate": "2026-09-04T14:33:17Z"
+                  },
+                  {
+                    "message": "chore(deps): resolve Gemfile.lock to patched gem versions (#9)\n\n* chore(deps): add bundler update workflow and Dependabot config\n\nGemfile pins only the github-pages gem, so individual gems cannot be\nbumped directly. The lockfile has been stuck at github-pages 226 since\n2022, leaving 42 open Dependabot alerts on Gemfile.lock.\n\n- bundle-update.yml: manually dispatched job that re-resolves\n  Gemfile.lock to the newest versions the github-pages constraints\n  allow (nokogiri is >= 1.16.2, < 2.0, so the patched 1.19.x is\n  reachable), then commits the result.\n- dependabot.yml: weekly bundler and monthly actions updates so the\n  lockfile does not drift again.\n\nCo-Authored-By: Claude Opus 5 <noreply@anthropic.com>\n\n* ci: also run bundle update on this branch push\n\nCo-Authored-By: Claude Opus 5 <noreply@anthropic.com>\n\n* chore(deps): resolve Gemfile.lock to patched gem versions\n\n* ci: drop temporary branch push trigger\n\nCo-Authored-By: Claude Opus 5 <noreply@anthropic.com>\n\n---------\n\nCo-authored-by: Claude Opus 5 <noreply@anthropic.com>\nCo-authored-by: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>",
+                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/ec1736d7c67e94c159114741eecd6021645298f1",
+                    "committedDate": "2026-09-04T13:40:59Z"
+                  },
+                  {
+                    "message": "Merge pull request #1\n\nBump nokogiri from 1.13.4 to 1.13.6",
+                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/b844da75765959d064fffb21b693298f724b1766",
+                    "committedDate": "2022-05-23T03:49:11Z"
+                  },
+                  {
+                    "message": "repos date update",
+                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/4432a078e4e1caadffb646b80c1640d902ac01e8",
+                    "committedDate": "2022-05-22T12:44:30Z"
+                  },
+                  {
+                    "message": "Bump nokogiri from 1.13.4 to 1.13.6\n\nBumps [nokogiri](https://github.com/sparklemotion/nokogiri) from 1.13.4 to 1.13.6.\n- [Release notes](https://github.com/sparklemotion/nokogiri/releases)\n- [Changelog](https://github.com/sparklemotion/nokogiri/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/sparklemotion/nokogiri/compare/v1.13.4...v1.13.6)\n\n---\nupdated-dependencies:\n- dependency-name: nokogiri\n  dependency-type: indirect\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/31c7271c1f09d4a980000dcc6adda0730bb30d74",
+                    "committedDate": "2022-05-19T03:45:23Z"
+                  },
+                  {
+                    "message": "피드 업데이트 -> 20220516",
+                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/8a0863ee4007b6d25f2b1295d838873131ae6815",
+                    "committedDate": "2022-05-16T01:25:04Z"
+                  },
+                  {
+                    "message": "제목과 통계 너비 변경",
+                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/47d73563ce25ea4b53f11f0836db66a4966e0631",
+                    "committedDate": "2022-05-16T01:24:24Z"
+                  },
+                  {
+                    "message": "저장소 순서를 푸시순으로 변경",
+                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/2fc08ffeb3d3c669d29722a92216eca3ae0eb9fc",
+                    "committedDate": "2022-05-16T01:24:07Z"
+                  },
+                  {
+                    "message": "최근 커밋 내역을 10개까지만 표시",
+                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/87d6f1903703143dda8f4b090537d5e9ae429616",
+                    "committedDate": "2022-05-16T01:23:47Z"
+                  },
+                  {
+                    "message": "mobile layout",
+                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/276f66aad4cf910fc3e15c344ba7808ff8f18c63",
+                    "committedDate": "2022-05-01T23:21:28Z"
+                  },
+                  {
+                    "message": "repos list layout uppdate",
+                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/37d2702d0e3f7772d1d0cfea07c5499c4eb03f24",
+                    "committedDate": "2022-05-01T23:14:05Z"
+                  },
+                  {
+                    "message": "new layout",
+                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/bdb2294602fe2493285c2c71ac670229100cebae",
+                    "committedDate": "2022-05-01T13:02:53Z"
+                  },
+                  {
+                    "message": "api layout update",
+                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/a46a6d0156b2fa19909187201cfa290efb61fd22",
+                    "committedDate": "2022-04-27T12:14:18Z"
+                  },
+                  {
+                    "message": "add language usage stat",
+                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/0e8b243bb81786548785ad10dfef84a63f2ede84",
+                    "committedDate": "2022-04-20T16:16:55Z"
+                  },
+                  {
+                    "message": "modify layout (mobile)",
+                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/f3456b1230336f25dac829f66cb14655cc696098",
+                    "committedDate": "2022-04-20T14:56:18Z"
+                  },
+                  {
+                    "message": "add devicons",
+                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/a58b35d70b6a53b19207fdfac7b30692f8c5b829",
+                    "committedDate": "2022-04-20T14:55:27Z"
+                  },
+                  {
+                    "message": "change layouts",
+                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/fa6f8c72d6257d2fde3a4eb845e7310f613d4b0c",
+                    "committedDate": "2022-04-19T23:05:14Z"
+                  },
+                  {
+                    "message": "add typescript",
+                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/06c56802209b0656b6c79ae4a7d863a1445eee10",
+                    "committedDate": "2022-04-19T23:05:00Z"
+                  },
+                  {
+                    "message": "new style",
+                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/8bc0e759290349ec1c5c87ed5a1f4812ba40955d",
+                    "committedDate": "2022-04-19T20:16:50Z"
+                  },
+                  {
+                    "message": "append ads.txt",
+                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/2ecfc2e96816958695b2f7dbf7ca16d5451e360c",
+                    "committedDate": "2021-07-21T09:33:34Z"
+                  },
+                  {
+                    "message": "repos update",
+                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/6f67eba665b116d923498a8f0e1cae731a14ffc5",
+                    "committedDate": "2020-02-24T08:56:37Z"
+                  },
+                  {
+                    "message": "update 20200224",
+                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/b4785b791198f0d2197c0dc9d537dc16df782a72",
+                    "committedDate": "2020-02-24T06:22:57Z"
+                  },
+                  {
+                    "message": "Add files via upload",
+                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/021f35f0d506348b01f23da2014aaae267f3e1d8",
+                    "committedDate": "2019-12-26T16:17:54Z"
+                  },
+                  {
+                    "message": "Add files via upload",
+                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/13b3bf7aea567045f7796fdc698bad00526d2dfd",
+                    "committedDate": "2019-12-16T04:39:09Z"
+                  },
+                  {
+                    "message": "새로 만든 기능 테스트",
+                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/0f4825e601c912383146204d26dac68f46d9815d",
+                    "committedDate": "2018-07-22T19:27:15Z"
+                  },
+                  {
+                    "message": "-fix navbar font size",
+                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/9bfa22d3cd6bed5780d47417e5912352efdbbb10",
+                    "committedDate": "2018-05-01T09:29:15Z"
+                  },
+                  {
+                    "message": "navbar fix (delete sidebar btn)",
+                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/6592340366a2e38d37c63b72388c5dbb3ee57fbf",
+                    "committedDate": "2018-05-01T09:10:42Z"
+                  },
+                  {
+                    "message": "soma0sd CV reset",
+                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/d9344fe031d3ea9082205f5e6d511c4b5aa8b2ba",
+                    "committedDate": "2018-05-01T06:48:23Z"
+                  },
+                  {
+                    "message": "파일 정리",
+                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/70580166d6e041b8343163cba7458fcd0d0e7a1e",
+                    "committedDate": "2017-12-06T09:27:30Z"
+                  },
+                  {
+                    "message": "링크 수정",
+                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/fad40b9b4a303574eec339269b48bb5bdf1e7f04",
+                    "committedDate": "2017-12-06T09:25:18Z"
+                  },
+                  {
+                    "message": "버그 수정",
+                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/10d36ed1e302826639dae2423c8c854e51b7e9d2",
+                    "committedDate": "2017-12-06T06:30:00Z"
+                  },
+                  {
+                    "message": "세부 조정",
+                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/9a3af77217e3a0d4169a101787a50ae41211433c",
+                    "committedDate": "2017-12-06T06:27:26Z"
+                  },
+                  {
+                    "message": "이미지 크기 조정",
+                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/6a6eaf346f9a14ef5511568496698b35827ba2bc",
+                    "committedDate": "2017-12-06T06:15:47Z"
+                  },
+                  {
+                    "message": "추가 개인화 및 필드 테스트",
+                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/24a4af8fa7ac8ff8546593d0d1427d291c44c61d",
+                    "committedDate": "2017-12-06T06:13:45Z"
+                  },
+                  {
+                    "message": "개인화",
+                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/feed6db366d64804ddd6ebbec22c1576700c56ed",
+                    "committedDate": "2017-12-06T05:23:35Z"
+                  },
+                  {
+                    "message": "Theme 적용",
+                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/e62dcc9f309e67ec5019db7e0b1413967cb81a1d",
+                    "committedDate": "2017-12-06T05:19:19Z"
+                  },
+                  {
+                    "message": "permalink test",
+                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/467466b896403ad352a6c37f722f16e9a648bdf3",
+                    "committedDate": "2017-12-06T04:23:30Z"
+                  },
+                  {
+                    "message": "Set theme jekyll-theme-cayman",
+                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/b0a9764562ebcb21bd4db4823ec98c7148864108",
+                    "committedDate": "2017-12-06T04:08:25Z"
+                  },
+                  {
+                    "message": "Initial commit",
+                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/3c1afa24ff2784d733f30f5b35548264175270fb",
+                    "committedDate": "2017-11-19T10:29:30Z"
+                  }
+                ],
+                "totalCount": 66
+              }
+            },
+            "languages": {
+              "edges": [
+                {
+                  "size": 23944,
+                  "node": {
+                    "name": "HTML",
+                    "color": "#e34c26"
+                  }
+                },
+                {
+                  "size": 18458,
+                  "node": {
+                    "name": "SCSS",
+                    "color": "#c6538c"
+                  }
+                },
+                {
+                  "size": 6795,
+                  "node": {
+                    "name": "TypeScript",
+                    "color": "#3178c6"
+                  }
+                },
+                {
+                  "size": 6005,
+                  "node": {
+                    "name": "Python",
+                    "color": "#3572A5"
+                  }
+                },
+                {
+                  "size": 74,
+                  "node": {
+                    "name": "Ruby",
+                    "color": "#701516"
+                  }
+                }
+              ]
+            }
+          },
+          {
             "nameWithOwner": "soma0sd/Session-Meter",
             "description": "Claude·Codex·Gemini·Antigravity IDE 구독 사용량을 트레이 아이콘·데스크톱 위젯·통계 창으로 보여 주는 Windows 데스크톱 앱. 5시간·주간 한도와 초기화까지 남은 시간, 소진 예측, 임계치 알림을 제공합니다. (Tauri v2 + Svelte)",
             "createdAt": "2026-07-18T13:18:06Z",
@@ -428,563 +990,6 @@
                   "node": {
                     "name": "NSIS",
                     "color": null
-                  }
-                }
-              ]
-            }
-          },
-          {
-            "nameWithOwner": "soma0sd/Tistory-Simple-Skin",
-            "description": null,
-            "createdAt": "2021-12-14T10:15:29Z",
-            "updatedAt": "2026-10-26T05:28:15Z",
-            "pushedAt": "2026-12-16T04:08:20Z",
-            "url": "https://github.com/soma0sd/Tistory-Simple-Skin",
-            "homepageUrl": null,
-            "isArchived": false,
-            "isPrivate": false,
-            "object": {
-              "history": {
-                "nodes": [
-                  {
-                    "message": "chore(deps): bump http-proxy-middleware from 2.0.10 to 2.0.12 (#34)\n\nBumps [http-proxy-middleware](https://github.com/chimurai/http-proxy-middleware) from 2.0.10 to 2.0.12.\n- [Release notes](https://github.com/chimurai/http-proxy-middleware/releases)\n- [Changelog](https://github.com/chimurai/http-proxy-middleware/blob/v2.0.12/CHANGELOG.md)\n- [Commits](https://github.com/chimurai/http-proxy-middleware/compare/v2.0.10...v2.0.12)\n\n---\nupdated-dependencies:\n- dependency-name: http-proxy-middleware\n  dependency-version: 2.0.12\n  dependency-type: indirect\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
-                    "url": "https://github.com/soma0sd/Tistory-Simple-Skin/commit/0418df28c53a5b079a6172ae48f272abfc1f024f",
-                    "committedDate": "2026-12-04T06:58:00Z"
-                  },
-                  {
-                    "message": "fix(deps): resolve remaining medium security alerts",
-                    "url": "https://github.com/soma0sd/Tistory-Simple-Skin/commit/c410a4bd0c70bcf89d29c5639aa9e45812e6dc9a",
-                    "committedDate": "2026-11-24T10:44:40Z"
-                  },
-                  {
-                    "message": "fix(build): make clean Tidory production builds reproducible",
-                    "url": "https://github.com/soma0sd/Tistory-Simple-Skin/commit/24dbed0962a56cb72aa4a3136657d6211b882ce5",
-                    "committedDate": "2026-11-24T05:14:53Z"
-                  },
-                  {
-                    "message": "fix(deps): remediate Tistory skin security audit findings",
-                    "url": "https://github.com/soma0sd/Tistory-Simple-Skin/commit/2343d685582f85836a433c3924c620d0ae579906",
-                    "committedDate": "2026-11-24T02:16:22Z"
-                  },
-                  {
-                    "message": "Bump follow-redirects from 1.16.0 to 1.16.1 (#27)\n\nBumps [follow-redirects](https://github.com/follow-redirects/follow-redirects) from 1.16.0 to 1.16.1.\n- [Release notes](https://github.com/follow-redirects/follow-redirects/releases)\n- [Commits](https://github.com/follow-redirects/follow-redirects/compare/v1.16.0...v1.16.1)\n\n---\nupdated-dependencies:\n- dependency-name: follow-redirects\n  dependency-version: 1.16.1\n  dependency-type: indirect\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>\nCo-authored-by: Jin SeungWan <soma0sd@gmail.com>",
-                    "url": "https://github.com/soma0sd/Tistory-Simple-Skin/commit/874c1cade2dcaff261407aa981919824e72ee04c",
-                    "committedDate": "2026-10-26T05:28:10Z"
-                  },
-                  {
-                    "message": "Bump undici from 7.29.0 to 7.30.1 (#30)\n\nBumps [undici](https://github.com/nodejs/undici) from 7.29.0 to 7.30.1.\n- [Release notes](https://github.com/nodejs/undici/releases)\n- [Commits](https://github.com/nodejs/undici/compare/v7.29.0...v7.30.1)\n\n---\nupdated-dependencies:\n- dependency-name: undici\n  dependency-version: 7.30.1\n  dependency-type: indirect\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
-                    "url": "https://github.com/soma0sd/Tistory-Simple-Skin/commit/87c1a83df510da141d2b0c8458aa4b5422192a31",
-                    "committedDate": "2026-10-26T05:27:21Z"
-                  },
-                  {
-                    "message": "ci: run Tidory build workflow on Node 22 (#28)\n\nThe workflow pinned Node 12, which fails to parse the current dependency\ntree (SyntaxError: Unexpected token '?' in node_modules/commander) and\ncannot install undici 7.30 (engines >=20.18.1). Bump to Node 22 (LTS).\n\nCo-authored-by: soma0sd <13076492+soma0sd@users.noreply.github.com>\nCo-authored-by: Claude Sonnet 5.5 <noreply@anthropic.com>",
-                    "url": "https://github.com/soma0sd/Tistory-Simple-Skin/commit/9d2c195f2d561ca23911b31fb37bf32f0c39d3c9",
-                    "committedDate": "2026-10-26T05:21:14Z"
-                  },
-                  {
-                    "message": "chore: stop tracking .env (#21)\n\n.env was committed to this public repository. The file is empty, so\nnothing leaked, but it was not listed in .gitignore - the next time it\nholds a Tistory token or any other credential it would be published\nalong with it.\n\nRemoved from the index (the working copy is untouched) and added to\n.gitignore next to tidory.config.js, which is ignored for the same\nreason.\n\nCo-authored-by: Claude Opus 5 <noreply@anthropic.com>",
-                    "url": "https://github.com/soma0sd/Tistory-Simple-Skin/commit/f08f43f05b6b092efbeccfa8548333eeb3de76f0",
-                    "committedDate": "2026-09-04T14:02:58Z"
-                  },
-                  {
-                    "message": "chore(deps): update toolchain and re-resolve package-lock (#20)\n\n`npm install` could not even resolve the tree: eslint was pinned at ^6.8.0\nwhile eslint-config-standard ^17 requires eslint ^8.0.1, so the lockfile had\nbeen frozen since 2022 with 100 open Dependabot alerts (7 critical, 46 high).\n\n- eslint 6 -> 8.57.1, the last release that still reads .eslintrc.yml, so\n  the existing config needs no rewrite.\n- eslint-plugin-node -> eslint-plugin-n 16 (the maintained successor, and\n  what eslint-config-standard 17 declares as a peer).\n- Drop eslint-loader (deprecated in favour of eslint-webpack-plugin) and\n  eslint-plugin-standard (folded into eslint-config-standard since 16).\n- typescript 4.6 -> 5.9, sass 1.51 -> 1.104, concurrently 7 -> 9,\n  autoprefixer, pug-lint and tidory to current.\n\nnpm audit: 79 -> 9 findings, 0 critical. The remainder are transitive\nthrough tidory 8.4.3 (copy-webpack-plugin, webpack-dev-server -> sockjs,\nexpress -> qs) and cannot be fixed from this repository.\n\nCo-authored-by: Claude Opus 5 <noreply@anthropic.com>",
-                    "url": "https://github.com/soma0sd/Tistory-Simple-Skin/commit/1622f9097727c7250e7785a857fa92c705e222b0",
-                    "committedDate": "2026-09-04T13:47:18Z"
-                  },
-                  {
-                    "message": "Bump shelljs from 0.8.4 to 0.8.5\n\nBumps [shelljs](https://github.com/shelljs/shelljs) from 0.8.4 to 0.8.5.\n- [Release notes](https://github.com/shelljs/shelljs/releases)\n- [Changelog](https://github.com/shelljs/shelljs/blob/master/CHANGELOG.md)\n- [Commits](https://github.com/shelljs/shelljs/compare/v0.8.4...v0.8.5)\n\n---\nupdated-dependencies:\n- dependency-name: shelljs\n  dependency-type: indirect\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
-                    "url": "https://github.com/soma0sd/Tistory-Simple-Skin/commit/bd72167e0cc7c5877bb3267c1040514dfe05aa99",
-                    "committedDate": "2022-05-16T01:39:43Z"
-                  },
-                  {
-                    "message": "change styles and tag page",
-                    "url": "https://github.com/soma0sd/Tistory-Simple-Skin/commit/932dd49af7325062f994c8ebbb526ed3b718baa7",
-                    "committedDate": "2022-05-16T01:05:58Z"
-                  },
-                  {
-                    "message": "mod) dev console",
-                    "url": "https://github.com/soma0sd/Tistory-Simple-Skin/commit/c2ba2f1f7a8dc7720747215f04a280fe43e56f5c",
-                    "committedDate": "2022-05-16T01:05:58Z"
-                  },
-                  {
-                    "message": "script update",
-                    "url": "https://github.com/soma0sd/Tistory-Simple-Skin/commit/5654532fd306a84aa9365d960901143039355d39",
-                    "committedDate": "2022-05-16T01:05:58Z"
-                  },
-                  {
-                    "message": "script update",
-                    "url": "https://github.com/soma0sd/Tistory-Simple-Skin/commit/02fa00f1cc5bdaaba0ad25c975899d6247cab9dc",
-                    "committedDate": "2022-05-16T01:05:58Z"
-                  },
-                  {
-                    "message": "change styles",
-                    "url": "https://github.com/soma0sd/Tistory-Simple-Skin/commit/3ce61214574b12b39d5c43c92ebfc111e493b481",
-                    "committedDate": "2022-05-16T01:05:58Z"
-                  },
-                  {
-                    "message": "change Structure",
-                    "url": "https://github.com/soma0sd/Tistory-Simple-Skin/commit/27659c2e69ad58c0e516db59c1cfb02554f3c1dc",
-                    "committedDate": "2022-05-16T01:05:58Z"
-                  },
-                  {
-                    "message": "add sass and typescript",
-                    "url": "https://github.com/soma0sd/Tistory-Simple-Skin/commit/0d2db192fd90ce6e1960d78719c6ffbb70b00d11",
-                    "committedDate": "2022-05-16T01:05:58Z"
-                  },
-                  {
-                    "message": "fix readme",
-                    "url": "https://github.com/soma0sd/Tistory-Simple-Skin/commit/01159f1859d43bca780c3bad2f2798fbfbc7738b",
-                    "committedDate": "2021-12-19T13:43:14Z"
-                  },
-                  {
-                    "message": "add new colorsets",
-                    "url": "https://github.com/soma0sd/Tistory-Simple-Skin/commit/0e7575997e5c87aaf30d3141661480375ea3de9c",
-                    "committedDate": "2021-12-19T13:26:39Z"
-                  },
-                  {
-                    "message": "comments add scripts",
-                    "url": "https://github.com/soma0sd/Tistory-Simple-Skin/commit/6d6ad042d24ebead598f8c3d5756f0091ab3d627",
-                    "committedDate": "2021-12-19T13:26:39Z"
-                  },
-                  {
-                    "message": "git flow fix",
-                    "url": "https://github.com/soma0sd/Tistory-Simple-Skin/commit/3e4f0efed0e8a56fea98ec16e5b67a4c981fe408",
-                    "committedDate": "2021-12-19T13:26:39Z"
-                  },
-                  {
-                    "message": "Merge pull request #1 from soma0sd/v1.0\n\nv1.0 version init",
-                    "url": "https://github.com/soma0sd/Tistory-Simple-Skin/commit/99945349b77cc39a6d4a99b0ceb0c0a68540268e",
-                    "committedDate": "2021-12-15T13:11:16Z"
-                  },
-                  {
-                    "message": "do not linting",
-                    "url": "https://github.com/soma0sd/Tistory-Simple-Skin/commit/bb0ac3d26f544daa9342ebebbd06094601b49c22",
-                    "committedDate": "2021-12-15T13:09:56Z"
-                  },
-                  {
-                    "message": "version init",
-                    "url": "https://github.com/soma0sd/Tistory-Simple-Skin/commit/f185d0bc758067dd840f4d21769019f901582032",
-                    "committedDate": "2021-12-15T13:05:29Z"
-                  },
-                  {
-                    "message": "Initial commit",
-                    "url": "https://github.com/soma0sd/Tistory-Simple-Skin/commit/ab5a7b2ec56772dcbd56d090275c291aa6fa78ec",
-                    "committedDate": "2021-12-14T10:15:32Z"
-                  }
-                ],
-                "totalCount": 25
-              }
-            },
-            "languages": {
-              "edges": [
-                {
-                  "size": 10342,
-                  "node": {
-                    "name": "Pug",
-                    "color": "#a86454"
-                  }
-                },
-                {
-                  "size": 7932,
-                  "node": {
-                    "name": "SCSS",
-                    "color": "#c6538c"
-                  }
-                },
-                {
-                  "size": 5244,
-                  "node": {
-                    "name": "JavaScript",
-                    "color": "#f1e05a"
-                  }
-                },
-                {
-                  "size": 3595,
-                  "node": {
-                    "name": "TypeScript",
-                    "color": "#3178c6"
-                  }
-                }
-              ]
-            }
-          },
-          {
-            "nameWithOwner": "soma0sd/soma0sd.github.io",
-            "description": "GitHub Pages using GitHub GraphQL API",
-            "createdAt": "2017-11-19T10:29:29Z",
-            "updatedAt": "2026-11-08T21:07:33Z",
-            "pushedAt": "2026-12-13T21:09:47Z",
-            "url": "https://github.com/soma0sd/soma0sd.github.io",
-            "homepageUrl": "https://soma0sd.github.io/",
-            "isArchived": false,
-            "isPrivate": false,
-            "object": {
-              "history": {
-                "nodes": [
-                  {
-                    "message": "chore(data): refresh GitHub API data",
-                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/3c92338cce4fc8f97f0fccfcb43cec9282547326",
-                    "committedDate": "2026-12-13T21:09:46Z"
-                  },
-                  {
-                    "message": "feat: 프로필 목록에 개인 사이트 링크 추가",
-                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/aef5a774af36ef857d74fdf9f1e8af76d7f674a0",
-                    "committedDate": "2026-12-09T05:23:07Z"
-                  },
-                  {
-                    "message": "chore(data): refresh GitHub API data",
-                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/13a2a7fe9e8d78329fee9d5fd8bef81e09e04806",
-                    "committedDate": "2026-12-06T21:08:20Z"
-                  },
-                  {
-                    "message": "chore(data): refresh GitHub API data",
-                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/95a7e0da3856099189aa8c1a55d2dde187e2601a",
-                    "committedDate": "2026-11-29T21:08:28Z"
-                  },
-                  {
-                    "message": "chore(data): refresh GitHub API data",
-                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/b5a478bc0912a76e1961ce8462ef7d35d2e9e9a9",
-                    "committedDate": "2026-11-22T21:08:01Z"
-                  },
-                  {
-                    "message": "chore(data): refresh GitHub API data",
-                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/a3ddb9469ceaa4e76f38444d4d2950a0423d3a71",
-                    "committedDate": "2026-11-15T21:07:44Z"
-                  },
-                  {
-                    "message": "Merge pull request #12 from soma0sd/dependabot/bundler/github-pages-233\n\nBump github-pages from 232 to 233",
-                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/f971fa1456862b49c361a2e0d0c24a39d92c3c38",
-                    "committedDate": "2026-11-13T07:33:13Z"
-                  },
-                  {
-                    "message": "Bump github-pages from 232 to 233\n\nBumps [github-pages](https://github.com/github/pages-gem) from 232 to 233.\n- [Release notes](https://github.com/github/pages-gem/releases)\n- [Commits](https://github.com/github/pages-gem/compare/v232...v233)\n\n---\nupdated-dependencies:\n- dependency-name: github-pages\n  dependency-version: '233'\n  dependency-type: direct:development\n  update-type: version-update:semver-major\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
-                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/5338b37a5ee8f2ce07ee8e7c045f1aa835de6ab8",
-                    "committedDate": "2026-11-13T07:25:53Z"
-                  },
-                  {
-                    "message": "Merge pull request #13 from soma0sd/dependabot/bundler/activesupport-8.1.4.1\n\nBump activesupport from 8.1.3.1 to 8.1.4.1",
-                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/abc2496d26788aae4dc2a78480ca23f03d9b42a3",
-                    "committedDate": "2026-11-13T07:24:00Z"
-                  },
-                  {
-                    "message": "Bump activesupport from 8.1.3.1 to 8.1.4.1\n\nBumps [activesupport](https://github.com/rails/rails) from 8.1.3.1 to 8.1.4.1.\n- [Release notes](https://github.com/rails/rails/releases)\n- [Changelog](https://github.com/rails/rails/blob/v8.1.4.1/activesupport/CHANGELOG.md)\n- [Commits](https://github.com/rails/rails/compare/v8.1.3.1...v8.1.4.1)\n\n---\nupdated-dependencies:\n- dependency-name: activesupport\n  dependency-version: 8.1.4.1\n  dependency-type: indirect\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
-                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/945359ea4b9f4d6d609579916472323013bdee95",
-                    "committedDate": "2026-11-10T22:48:03Z"
-                  },
-                  {
-                    "message": "chore(data): refresh GitHub API data",
-                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/e9a41d3f3f69d77f390c7538d65bea3795b9e2a4",
-                    "committedDate": "2026-11-08T21:07:28Z"
-                  },
-                  {
-                    "message": "Bump actions/setup-python from 5 to 7 (#11)\n\nBumps [actions/setup-python](https://github.com/actions/setup-python) from 5 to 7.\n- [Release notes](https://github.com/actions/setup-python/releases)\n- [Commits](https://github.com/actions/setup-python/compare/v5...v7)\n\n---\nupdated-dependencies:\n- dependency-name: actions/setup-python\n  dependency-version: '7'\n  dependency-type: direct:production\n  update-type: version-update:semver-major\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
-                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/172337ba00ee88ed73e868bacd414e5fab9f4a47",
-                    "committedDate": "2026-11-03T06:46:32Z"
-                  },
-                  {
-                    "message": "chore(data): refresh GitHub API data",
-                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/b4b977b3c4b028fa73da82188adc5311480608b1",
-                    "committedDate": "2026-11-01T21:08:00Z"
-                  },
-                  {
-                    "message": "chore(data): refresh GitHub API data",
-                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/8c47d2a824a737e0f62899636aa4a1a058733875",
-                    "committedDate": "2026-10-25T21:11:41Z"
-                  },
-                  {
-                    "message": "chore(data): refresh GitHub API data",
-                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/e6fcbc2217db5eebb9ef809662515287bca44a21",
-                    "committedDate": "2026-10-18T21:11:32Z"
-                  },
-                  {
-                    "message": "chore(data): refresh GitHub API data",
-                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/8690f8c75d574e7f6245ca643653668eb574c0ed",
-                    "committedDate": "2026-10-11T21:13:12Z"
-                  },
-                  {
-                    "message": "chore(data): refresh GitHub API data",
-                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/1caa338b6472e87c1ff3e8d18f34631d191c8df0",
-                    "committedDate": "2026-10-04T21:25:00Z"
-                  },
-                  {
-                    "message": "chore(data): refresh GitHub API data",
-                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/c7e1be463b110f5b58446c8e32ee7c98625f6b8f",
-                    "committedDate": "2026-09-27T21:13:01Z"
-                  },
-                  {
-                    "message": "chore(data): refresh GitHub API data",
-                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/31c1de27116528d86fd8ff98762583620fe53ae5",
-                    "committedDate": "2026-09-20T21:12:25Z"
-                  },
-                  {
-                    "message": "chore(data): refresh GitHub API data",
-                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/805516fad86df46701b19c64f032092cf9ac4fd5",
-                    "committedDate": "2026-09-13T21:11:47Z"
-                  },
-                  {
-                    "message": "chore(data): refresh GitHub API data",
-                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/3265063057fb57fd9499204d02650bdba6065276",
-                    "committedDate": "2026-09-07T01:39:28Z"
-                  },
-                  {
-                    "message": "build: primer 테마 비활성화 및 Gemfile.lock 재생성\n\n`github-pages` gem 이 `jekyll-theme-primer` 를 기본 테마로 끼워 넣어, 어느\n페이지도 참조하지 않는 `assets/css/style.css`(76KB)가 매 빌드 배포됐다. 자체\n레이아웃만 쓰므로 빈 `theme:` 키로 테마를 껐다(gem 이 공식 지원하는 경로다).\n\n빌드 산출물을 점검하다 루트의 `AGENTS.md` 가 페이지로 렌더돼 배포 대상에\n들어가는 것을 확인해 `exclude` 에 추가했다.\n\n`Gemfile.lock` 은 통째로 재생성했다. gem 버전 변동은 없고(github-pages 232),\n로컬·CI 양쪽 플랫폼과 bundler 4.x 의 CHECKSUMS 절이 들어갔다.\n\nCo-Authored-By: Claude Opus 5 <noreply@anthropic.com>",
-                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/922888a4440d1eaeef7e75af9ee2e0d6d6b7d8ce",
-                    "committedDate": "2026-09-07T01:20:27Z"
-                  },
-                  {
-                    "message": "ci: 주간 GitHub 데이터 수집 워크플로 추가\n\n`_data/github/*.json` 을 손으로 갱신하던 것을 자동화한다. 매주 월요일 06:00 KST\n에 수집하고, 변경이 있을 때만 커밋·푸시한다(푸시가 곧 Pages 재빌드다).\n\n기본값은 자동 발급되는 `GITHUB_TOKEN` 이며, 별도 PAT 가 필요하면 저장소 시크릿\n`GH_DATA_TOKEN` 을 만들면 그쪽이 우선한다.\n\nCo-Authored-By: Claude Opus 5 <noreply@anthropic.com>",
-                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/caecf5ce74782729d1a573b2ee8de8d37ee8104f",
-                    "committedDate": "2026-09-07T01:20:27Z"
-                  },
-                  {
-                    "message": "chore(data): GitHub 데이터 갱신\n\n마지막 수집이 2022-05 라 화면이 계정 현황과 어긋나 있었다. 저장소 15개에서\n19개로, 언어 통계와 커밋 목록도 함께 갱신했다.\n\nCo-Authored-By: Claude Opus 5 <noreply@anthropic.com>",
-                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/4a987334ed71eeea6fd90a9ff3a438c2821d9a44",
-                    "committedDate": "2026-09-07T01:20:27Z"
-                  },
-                  {
-                    "message": "refactor(data): GraphQL 쿼리를 user(login:) 로 전환\n\n`viewer` 는 인증 주체의 데이터를 돌려주므로 개인 액세스 토큰이 반드시 필요했다.\n공개 데이터만 쓰는데도 PAT 를 저장소 시크릿에 넣어야 하는 구조라, 조회 대상을\n`user(login: $login)` 으로 바꿔 GitHub Actions 가 자동 발급하는 `GITHUB_TOKEN`\n으로도 수집이 되게 했다.\n\n- 계정 이름은 환경변수 `GITHUB_LOGIN`(기본 `soma0sd`)으로 덮어쓸 수 있다.\n- `Authorization` 헤더를 `bearer` 스킴으로 맞췄다.\n- 커밋 이력 조회에 `first: 100` 을 명시해 기존 수집 결과와 동일하게 유지했다.\n- 의존성을 `python/requirements.txt` 로 고정했다.\n\nCo-Authored-By: Claude Opus 5 <noreply@anthropic.com>",
-                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/1facac6bcb1c8d44a9454c0da29e475f0a87c126",
-                    "committedDate": "2026-09-07T01:20:27Z"
-                  },
-                  {
-                    "message": "사이트 전면 개편: 보안 강화, 인디고 라이트/다크 테마, 투톤 SVG 아이콘\n\n보안\n- Liquid 데이터 출력 전면 escape. 외부 기여자가 쓴 커밋 메시지가 원문 그대로\n  렌더되어 `<support@github.com>` 같은 문자열이 태그로 파싱되던 문제 해결\n- homepageUrl 을 http/https 접두 검사 후에만 링크로 변환. 빈 문자열이 참으로\n  취급돼 href=\"\" 인 죽은 링크가 생기던 문제 해결\n- 외부 CDN(normalize, Google Fonts, Material Icons, devicon) 의존성 제거 후\n  Content-Security-Policy 메타 적용. 인라인 onclick 제거\n- 미참조 temp.json 삭제(공개 배포되던 2022-05 메타데이터 덤프)\n- _config.yml exclude 로 python, tsconfig, package 파일의 공개 배포 차단\n- get_github_api.py: 공개 저장소만 조회, 요청 타임아웃, UTF-8 인코딩 명시,\n  GITHUB_TOKEN 환경변수 지원, GraphQL 오류 검사\n\n레이아웃, UI/UX\n- 레이아웃을 뼈대(default)와 본문(home) 2단으로 분리. 404 가 첫 화면 전체를\n  그린 뒤 맨 아래에 문구만 붙던 구조 해결\n- 프로필 중앙 정렬을 absolute 에서 flex 로 변경(내용이 길면 잘리던 문제)\n- 커밋 목록을 네이티브 details 로 교체. 자바스크립트 없이 동작하고 max-height\n  클리핑도 사라짐. 커밋 메시지는 첫 줄만 표시\n- 저장소 카드 반응형 2열, 보관 배지, 설명 없는 저장소 안내\n- 접근성: 단일 h1, main 랜드마크, 건너뛰기 링크, 포커스 표시 복원,\n  본문 대비 4.5:1 이상 확보\n\n테마, 아이콘\n- 인디고 색상 토큰 도입. 라이트 #3949AB, 다크 #A5B0E8\n- 라이트/다크 지원, 기본값은 시스템 설정. 첫 페인트 전 적용해 깜빡임 없음\n- 아이콘 전체를 투톤 SVG 스프라이트로 교체(_includes/icons.html)\n\n프로필 표시\n- _config.yml 의 profile 키로 한국어 이름, 소속, 직급 지정\n- seo 제목이 길어지지 않도록 tagline 을 description 과 분리\n\n기타\n- TypeScript 빌드 재현성을 위한 package.json 추가\n- Gemfile.lock 에 x64-mingw-ucrt 플랫폼 추가(윈도우 로컬 빌드용, gem 버전 변동 없음)\n\nRuby 3.3 + github-pages 232 로 로컬 정식 빌드하여 확인함.\n\nCo-Authored-By: Claude Opus 5 <noreply@anthropic.com>",
-                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/bb28a52699e6cdb9c6d289857bb98b036c3faf2b",
-                    "committedDate": "2026-09-06T13:24:25Z"
-                  },
-                  {
-                    "message": "Bump actions/checkout from 4 to 7 (#10)\n\nBumps [actions/checkout](https://github.com/actions/checkout) from 4 to 7.\n- [Release notes](https://github.com/actions/checkout/releases)\n- [Changelog](https://github.com/actions/checkout/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/actions/checkout/compare/v4...v7)\n\n---\nupdated-dependencies:\n- dependency-name: actions/checkout\n  dependency-version: '7'\n  dependency-type: direct:production\n  update-type: version-update:semver-major\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
-                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/5e8241caffaf3b3fe694a456467664a5ea15cc32",
-                    "committedDate": "2026-09-04T14:33:17Z"
-                  },
-                  {
-                    "message": "chore(deps): resolve Gemfile.lock to patched gem versions (#9)\n\n* chore(deps): add bundler update workflow and Dependabot config\n\nGemfile pins only the github-pages gem, so individual gems cannot be\nbumped directly. The lockfile has been stuck at github-pages 226 since\n2022, leaving 42 open Dependabot alerts on Gemfile.lock.\n\n- bundle-update.yml: manually dispatched job that re-resolves\n  Gemfile.lock to the newest versions the github-pages constraints\n  allow (nokogiri is >= 1.16.2, < 2.0, so the patched 1.19.x is\n  reachable), then commits the result.\n- dependabot.yml: weekly bundler and monthly actions updates so the\n  lockfile does not drift again.\n\nCo-Authored-By: Claude Opus 5 <noreply@anthropic.com>\n\n* ci: also run bundle update on this branch push\n\nCo-Authored-By: Claude Opus 5 <noreply@anthropic.com>\n\n* chore(deps): resolve Gemfile.lock to patched gem versions\n\n* ci: drop temporary branch push trigger\n\nCo-Authored-By: Claude Opus 5 <noreply@anthropic.com>\n\n---------\n\nCo-authored-by: Claude Opus 5 <noreply@anthropic.com>\nCo-authored-by: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>",
-                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/ec1736d7c67e94c159114741eecd6021645298f1",
-                    "committedDate": "2026-09-04T13:40:59Z"
-                  },
-                  {
-                    "message": "Merge pull request #1\n\nBump nokogiri from 1.13.4 to 1.13.6",
-                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/b844da75765959d064fffb21b693298f724b1766",
-                    "committedDate": "2022-05-23T03:49:11Z"
-                  },
-                  {
-                    "message": "repos date update",
-                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/4432a078e4e1caadffb646b80c1640d902ac01e8",
-                    "committedDate": "2022-05-22T12:44:30Z"
-                  },
-                  {
-                    "message": "Bump nokogiri from 1.13.4 to 1.13.6\n\nBumps [nokogiri](https://github.com/sparklemotion/nokogiri) from 1.13.4 to 1.13.6.\n- [Release notes](https://github.com/sparklemotion/nokogiri/releases)\n- [Changelog](https://github.com/sparklemotion/nokogiri/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/sparklemotion/nokogiri/compare/v1.13.4...v1.13.6)\n\n---\nupdated-dependencies:\n- dependency-name: nokogiri\n  dependency-type: indirect\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
-                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/31c7271c1f09d4a980000dcc6adda0730bb30d74",
-                    "committedDate": "2022-05-19T03:45:23Z"
-                  },
-                  {
-                    "message": "피드 업데이트 -> 20220516",
-                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/8a0863ee4007b6d25f2b1295d838873131ae6815",
-                    "committedDate": "2022-05-16T01:25:04Z"
-                  },
-                  {
-                    "message": "제목과 통계 너비 변경",
-                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/47d73563ce25ea4b53f11f0836db66a4966e0631",
-                    "committedDate": "2022-05-16T01:24:24Z"
-                  },
-                  {
-                    "message": "저장소 순서를 푸시순으로 변경",
-                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/2fc08ffeb3d3c669d29722a92216eca3ae0eb9fc",
-                    "committedDate": "2022-05-16T01:24:07Z"
-                  },
-                  {
-                    "message": "최근 커밋 내역을 10개까지만 표시",
-                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/87d6f1903703143dda8f4b090537d5e9ae429616",
-                    "committedDate": "2022-05-16T01:23:47Z"
-                  },
-                  {
-                    "message": "mobile layout",
-                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/276f66aad4cf910fc3e15c344ba7808ff8f18c63",
-                    "committedDate": "2022-05-01T23:21:28Z"
-                  },
-                  {
-                    "message": "repos list layout uppdate",
-                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/37d2702d0e3f7772d1d0cfea07c5499c4eb03f24",
-                    "committedDate": "2022-05-01T23:14:05Z"
-                  },
-                  {
-                    "message": "new layout",
-                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/bdb2294602fe2493285c2c71ac670229100cebae",
-                    "committedDate": "2022-05-01T13:02:53Z"
-                  },
-                  {
-                    "message": "api layout update",
-                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/a46a6d0156b2fa19909187201cfa290efb61fd22",
-                    "committedDate": "2022-04-27T12:14:18Z"
-                  },
-                  {
-                    "message": "add language usage stat",
-                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/0e8b243bb81786548785ad10dfef84a63f2ede84",
-                    "committedDate": "2022-04-20T16:16:55Z"
-                  },
-                  {
-                    "message": "modify layout (mobile)",
-                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/f3456b1230336f25dac829f66cb14655cc696098",
-                    "committedDate": "2022-04-20T14:56:18Z"
-                  },
-                  {
-                    "message": "add devicons",
-                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/a58b35d70b6a53b19207fdfac7b30692f8c5b829",
-                    "committedDate": "2022-04-20T14:55:27Z"
-                  },
-                  {
-                    "message": "change layouts",
-                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/fa6f8c72d6257d2fde3a4eb845e7310f613d4b0c",
-                    "committedDate": "2022-04-19T23:05:14Z"
-                  },
-                  {
-                    "message": "add typescript",
-                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/06c56802209b0656b6c79ae4a7d863a1445eee10",
-                    "committedDate": "2022-04-19T23:05:00Z"
-                  },
-                  {
-                    "message": "new style",
-                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/8bc0e759290349ec1c5c87ed5a1f4812ba40955d",
-                    "committedDate": "2022-04-19T20:16:50Z"
-                  },
-                  {
-                    "message": "append ads.txt",
-                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/2ecfc2e96816958695b2f7dbf7ca16d5451e360c",
-                    "committedDate": "2021-07-21T09:33:34Z"
-                  },
-                  {
-                    "message": "repos update",
-                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/6f67eba665b116d923498a8f0e1cae731a14ffc5",
-                    "committedDate": "2020-02-24T08:56:37Z"
-                  },
-                  {
-                    "message": "update 20200224",
-                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/b4785b791198f0d2197c0dc9d537dc16df782a72",
-                    "committedDate": "2020-02-24T06:22:57Z"
-                  },
-                  {
-                    "message": "Add files via upload",
-                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/021f35f0d506348b01f23da2014aaae267f3e1d8",
-                    "committedDate": "2019-12-26T16:17:54Z"
-                  },
-                  {
-                    "message": "Add files via upload",
-                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/13b3bf7aea567045f7796fdc698bad00526d2dfd",
-                    "committedDate": "2019-12-16T04:39:09Z"
-                  },
-                  {
-                    "message": "새로 만든 기능 테스트",
-                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/0f4825e601c912383146204d26dac68f46d9815d",
-                    "committedDate": "2018-07-22T19:27:15Z"
-                  },
-                  {
-                    "message": "-fix navbar font size",
-                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/9bfa22d3cd6bed5780d47417e5912352efdbbb10",
-                    "committedDate": "2018-05-01T09:29:15Z"
-                  },
-                  {
-                    "message": "navbar fix (delete sidebar btn)",
-                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/6592340366a2e38d37c63b72388c5dbb3ee57fbf",
-                    "committedDate": "2018-05-01T09:10:42Z"
-                  },
-                  {
-                    "message": "soma0sd CV reset",
-                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/d9344fe031d3ea9082205f5e6d511c4b5aa8b2ba",
-                    "committedDate": "2018-05-01T06:48:23Z"
-                  },
-                  {
-                    "message": "파일 정리",
-                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/70580166d6e041b8343163cba7458fcd0d0e7a1e",
-                    "committedDate": "2017-12-06T09:27:30Z"
-                  },
-                  {
-                    "message": "링크 수정",
-                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/fad40b9b4a303574eec339269b48bb5bdf1e7f04",
-                    "committedDate": "2017-12-06T09:25:18Z"
-                  },
-                  {
-                    "message": "버그 수정",
-                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/10d36ed1e302826639dae2423c8c854e51b7e9d2",
-                    "committedDate": "2017-12-06T06:30:00Z"
-                  },
-                  {
-                    "message": "세부 조정",
-                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/9a3af77217e3a0d4169a101787a50ae41211433c",
-                    "committedDate": "2017-12-06T06:27:26Z"
-                  },
-                  {
-                    "message": "이미지 크기 조정",
-                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/6a6eaf346f9a14ef5511568496698b35827ba2bc",
-                    "committedDate": "2017-12-06T06:15:47Z"
-                  },
-                  {
-                    "message": "추가 개인화 및 필드 테스트",
-                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/24a4af8fa7ac8ff8546593d0d1427d291c44c61d",
-                    "committedDate": "2017-12-06T06:13:45Z"
-                  },
-                  {
-                    "message": "개인화",
-                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/feed6db366d64804ddd6ebbec22c1576700c56ed",
-                    "committedDate": "2017-12-06T05:23:35Z"
-                  },
-                  {
-                    "message": "Theme 적용",
-                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/e62dcc9f309e67ec5019db7e0b1413967cb81a1d",
-                    "committedDate": "2017-12-06T05:19:19Z"
-                  },
-                  {
-                    "message": "permalink test",
-                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/467466b896403ad352a6c37f722f16e9a648bdf3",
-                    "committedDate": "2017-12-06T04:23:30Z"
-                  },
-                  {
-                    "message": "Set theme jekyll-theme-cayman",
-                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/b0a9764562ebcb21bd4db4823ec98c7148864108",
-                    "committedDate": "2017-12-06T04:08:25Z"
-                  },
-                  {
-                    "message": "Initial commit",
-                    "url": "https://github.com/soma0sd/soma0sd.github.io/commit/3c1afa24ff2784d733f30f5b35548264175270fb",
-                    "committedDate": "2017-11-19T10:29:30Z"
-                  }
-                ],
-                "totalCount": 65
-              }
-            },
-            "languages": {
-              "edges": [
-                {
-                  "size": 23944,
-                  "node": {
-                    "name": "HTML",
-                    "color": "#e34c26"
-                  }
-                },
-                {
-                  "size": 18458,
-                  "node": {
-                    "name": "SCSS",
-                    "color": "#c6538c"
-                  }
-                },
-                {
-                  "size": 6795,
-                  "node": {
-                    "name": "TypeScript",
-                    "color": "#3178c6"
-                  }
-                },
-                {
-                  "size": 6005,
-                  "node": {
-                    "name": "Python",
-                    "color": "#3572A5"
-                  }
-                },
-                {
-                  "size": 74,
-                  "node": {
-                    "name": "Ruby",
-                    "color": "#701516"
                   }
                 }
               ]
